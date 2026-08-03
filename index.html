@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sharp Global Exim | Enterprise B2B Export Products Portal</title>
+  <meta name="description"
+    content="Premier B2B export company delivering Fresh Fruits, Fresh Vegetables, Seafood, Araku Coffee, Coconut Products, and Indian Spices worldwide. APEDA, FSSAI, GlobalGAP certified.">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+  <link rel="stylesheet" href="./src/css/style.css">
+  <style>
+    /* Embedded Custom Luxury Utilities */
+    .admin-tab-btn {
+      padding: 10px 20px;
+      border: 1px solid var(--border-light);
+      background: #FFF;
+      color: var(--text-main);
+      font-weight: 700;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .admin-tab-btn.active,
+    .admin-tab-btn:hover {
+      background: var(--primary);
+      color: #FFF;
+      border-color: var(--accent);
+    }
+
+    .admin-tab-content {
+      display: none;
+    }
+
+    .admin-tab-content.active {
+      display: block;
+    }
+
+    .cat-filter-btn {
+      padding: 8px 16px;
+      border: 1px solid var(--border-light);
+      background: var(--bg-light);
+      color: var(--text-main);
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .cat-filter-btn.active,
+    .cat-filter-btn:hover {
+      background: var(--primary);
+      color: #FFF;
+      border-color: var(--accent);
+    }
+
+    .cert-badge {
+      background: #FFF;
+      border: 1.5px solid var(--border-gold);
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 8px 18px;
+      border-radius: 999px;
+      box-shadow: var(--shadow-sm);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- CUSTOM LUXURY CURSOR -->
+  <div class="custom-cursor-dot"></div>
+  <div class="custom-cursor-ring"></div>
+
+  <!-- STICKY GLASS HEADER -->
+  <header class="header-sticky">
+    <div class="header-inner">
+      <div class="container" style="display: flex; align-items: center; justify-content: space-between;">
+
+        <!-- Brand Logo -->
+        <a href="#/" class="nav-brand">
+          <div class="nav-logo-icon">S</div>
+          <div>
+            <div class="brand-name">SHARP GLOBAL EXIM</div>
+            <div class="brand-tagline">Connecting India's Finest Products</div>
+          </div>
+        </a>
+
+        <!-- Navigation Menu -->
+        <nav>
+          <ul class="nav-menu">
+            <li><a href="#/" class="nav-link active">Home</a></li>
+            <li><a href="#/why-us" class="nav-link">Why Us</a></li>
+            <li><a href="#/export" class="nav-link">Export Products</a></li>
+            <li><a href="#/import" class="nav-link">Import Products</a></li>
+            <li><a href="#/connect" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Actions -->
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <button class="btn btn-gold open-rfq-btn" data-product="General Inquiry">Request Quote</button>
+          <button class="mobile-toggle" style="display: none;">☰</button>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- DYNAMIC VIEW CONTAINER -->
+  <main id="appContainer"></main>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/916302846370?text=Hello%20SHARP%20GLOBAL%20EXIM%2C%0A%0AI%20am%20interested%20in%20your%20export%20products%20and%20would%20like%20to%20receive%20more%20information%20regarding%20pricing%2C%20product%20specifications%2C%20packaging%2C%20and%20shipment%20details.%0A%0APlease%20assist%20me.%0A%0AThank%20you."
+    target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor" style="width: 28px; height: 28px;"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+  </a>
+
+  <!-- GLOBAL RFQ MODAL -->
+  <div id="rfqModal" class="modal-overlay">
+    <div class="modal-card">
+      <button id="rfqModalClose" class="modal-close">✕</button>
+      <div style="margin-bottom: 24px; border-bottom: 2px solid var(--border-gold); padding-bottom: 12px;">
+        <div class="section-tag">Instant B2B Quote</div>
+        <h2 style="font-size: 2rem; color: var(--primary);">Request Official Export Quotation</h2>
+        <p style="color: #64748B; font-size: 0.92rem;">Submitting this form records your inquiry in our admin system and
+          redirects to WhatsApp for immediate quote dispatch.</p>
+      </div>
+
+      <form id="rfqForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Full Name *</label>
+            <input type="text" id="rfqName" class="form-control" required placeholder="e.g. Alexander Wright">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Company Name *</label>
+            <input type="text" id="rfqCompany" class="form-control" required placeholder="e.g. Apex Global Foods LLC">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Email Address *</label>
+            <input type="email" id="rfqEmail" class="form-control" required placeholder="alexander@company.com">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Buyer Country *</label>
+            <input type="text" id="rfqCountry" class="form-control" required placeholder="e.g. United States / UAE">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Mobile Number (with International Dial Code) *</label>
+          <div class="phone-group">
+            <select id="rfqCountryCode" class="form-control phone-select" required>
+              <option value="+971">🇦🇪 +971 (UAE)</option>
+            </select>
+            <input type="tel" id="rfqMobile" class="form-control" required placeholder="50 123 4567">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Target Product *</label>
+            <input type="text" id="rfqProduct" class="form-control" required
+              placeholder="e.g. Alphonso Mangoes / G4 Green Chilli">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Product Variant</label>
+            <input type="text" id="rfqVariant" class="form-control" placeholder="e.g. Alphonso / Stemless">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Target Quantity *</label>
+            <input type="number" id="rfqQuantity" class="form-control" required placeholder="e.g. 28">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Quantity Unit *</label>
+            <select id="rfqUnit" class="form-control" required>
+              <option value="Container (20ft/40ft Reefer)">Container (20ft/40ft Reefer)</option>
+              <option value="Metric Tons (MT)">Metric Tons (MT)</option>
+              <option value="Kilograms (KG)">Kilograms (KG)</option>
+              <option value="Cartons / Boxes">Cartons / Boxes</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Destination Port / Country *</label>
+          <input type="text" id="rfqDestination" class="form-control" required
+            placeholder="e.g. Jebel Ali Port, Dubai / Port of Rotterdam">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Additional Requirements</label>
+          <textarea id="rfqMessage" class="form-control" rows="3"
+            placeholder="Specify packaging type or target FOB/CIF price..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-gold" style="width: 100%; font-size: 1.05rem; padding: 14px;">Submit
+          Official Quotation Request →</button>
+      </form>
+      <!-- IMMEDIATE WHATSAPP CONTACT FOR RFQ -->
+      <div style="margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--border-light); text-align: center;">
+        <p style="font-size: 0.9rem; color: #64748B; margin-bottom: 12px; font-weight: 500;">
+          Need an immediate response?<br />📲 Chat with our export experts on WhatsApp.
+        </p>
+        <a href="https://wa.me/916302846370?text=Hello%20SHARP%20GLOBAL%20EXIM%2C%0A%0AI%20am%20interested%20in%20your%20export%20products%20and%20would%20like%20to%20receive%20more%20information%20regarding%20pricing%2C%20product%20specifications%2C%20packaging%2C%20and%20shipment%20details.%0A%0APlease%20assist%20me.%0A%0AThank%20you." target="_blank" class="btn btn-whatsapp-cta" style="padding: 10px 24px; font-size: 0.9rem;">
+          WhatsApp Now
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- CATALOGUE DOWNLOAD MODAL -->
+  <div id="catalogueModal" class="modal-overlay">
+    <div class="modal-card" style="max-width: 550px; text-align: center;">
+      <button id="catalogueModalClose" class="modal-close">✕</button>
+      <div style="font-size: 3rem; margin-bottom: 12px;">📄</div>
+      <h2 style="font-size: 2.2rem; color: var(--primary); margin-bottom: 12px;">Export Catalogue 2026</h2>
+      <p style="color: #64748B; margin-bottom: 24px;">Download our official 2026 Enterprise Product Catalogue including
+        specifications, container capacities, and certifications.</p>
+      <a href="./public/catalogues/sharp_global_exim_expanded.pdf" download="SHARP_GLOBAL_EXIM_EXPA.pdf"
+        id="confirmDownloadBtn" class="btn btn-gold"
+        style="width: 100%; text-decoration: none; display: block; text-align: center; box-sizing: border-box;">Download
+        Official PDF Catalogue (Instant)</a>
+    </div>
+  </div>
+
+  <!-- GLOBAL WHATSAPP CTA -->
+  <section class="global-whatsapp-cta-section">
+    <div class="container">
+      <div class="whatsapp-cta-card">
+        <div class="whatsapp-cta-info">
+          <h3>Need Product Details or a Quick Quote?</h3>
+          <p>Get in touch with our export team directly on WhatsApp for instant replies regarding pricing, catalog, specifications, and shipment schedules.</p>
+        </div>
+        <a href="https://wa.me/916302846370?text=Hello%20SHARP%20GLOBAL%20EXIM%2C%0A%0AI%20am%20interested%20in%20your%20export%20products%20and%20would%20like%20to%20receive%20more%20information%20regarding%20pricing%2C%20product%20specifications%2C%20packaging%2C%20and%20shipment%20details.%0A%0APlease%20assist%20me.%0A%0AThank%20you." target="_blank" class="btn btn-whatsapp-cta">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor" style="width: 20px; height: 20px; margin-right: 8px;"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+          Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>SHARP GLOBAL EXIM</h3>
+          <p>Connecting India's Finest Products with Global Markets. Premier B2B exporter of Fresh Fruits, Vegetables,
+            Seafood, Araku Coffee, Coconut Derivatives & Certified Spices.</p>
+          <div style="font-weight: 700; color: #F5E0A3; margin-top: 12px;">Certifications: APEDA | FSSAI | HACCP | ISO
+            22000 | GlobalG.A.P. | USFDA</div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Export Divisions</h4>
+          <ul class="footer-links">
+            <li><a href="#/export/fresh-fruits">Fresh Fruits (Mangoes, Grapes, Bananas...)</a></li>
+            <li><a href="#/export/fresh-vegetables">Fresh Vegetables (Chillies, Onions, Rice...)</a></li>
+            <li><a href="#/export/seafood">Seafood (Shrimps, Fish...)</a></li>
+            <li><a href="#/export/coffee">Coffee (Araku Valley Specialty)</a></li>
+            <li><a href="#/export/coconut-products">Coconut Products (Fresh & VCO)</a></li>
+            <li><a href="#/export/indian-spices">Indian Spices (Turmeric, Chilli, Pepper...)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#/">Home</a></li>
+            <li><a href="#/why-us">Why Sharp Global Exim</a></li>
+            <li><a href="#/export">Export Directory</a></li>
+            <li><a href="#/import">Import Division</a></li>
+            <li><a href="#/connect">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Trade Support</h4>
+          <p style="color: #94A3B8; font-size: 0.85rem; margin-bottom: 12px;">24x7 Global Trade Desk:</p>
+          <ul class="footer-links" style="margin-bottom: 16px;">
+            <li style="color: #FFFFFF; font-size: 0.9rem; margin-bottom: 8px;">
+              <a href="mailto:trade@sharpglobalexim.com" style="color: #F5E0A3; text-decoration: none;">📧 trade@sharpglobalexim.com</a>
+            </li>
+            <li style="color: #FFFFFF; font-size: 0.9rem; margin-bottom: 8px;">
+              <a href="https://wa.me/916302846370?text=Hello%20SHARP%20GLOBAL%20EXIM%2C%0A%0AI%20am%20interested%20in%20your%20export%20products%20and%20would%20like%20to%20receive%20more%20information%20regarding%20pricing%2C%20product%20specifications%2C%20packaging%2C%20and%20shipment%20details.%0A%0APlease%20assist%20me.%0A%0AThank%20you." target="_blank" style="color: #F5E0A3; text-decoration: none;">📞 +91 6302846370</a>
+            </li>
+            <li style="color: #25D366; font-weight: 700; font-size: 0.85rem; display: flex; align-items: center; gap: 6px;">
+              <span style="font-size: 1.1rem;">💬</span> WhatsApp Business Available
+            </li>
+          </ul>
+          <button class="btn btn-outline-gold open-rfq-btn" data-product="Footer Inquiry" style="width: 100%;">Request Quote</button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 Sharp Global Exim. All Rights Reserved. World Trade Center Complex, Mumbai, India.</div>
+        <div>Ultra-Premium B2B Export Portal.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STANDALONE BUNDLE SCRIPT (Compatible with file:// and http://) -->
+  <script src="./src/js/app.js"></script>
+</body>
+
+</html>

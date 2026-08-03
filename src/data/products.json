@@ -1,0 +1,1390 @@
+{
+  "categories": [
+    {
+      "id": "fresh-vegetables",
+      "name": "Fresh Vegetables",
+      "slug": "fresh-vegetables",
+      "tagline": "Farm-Fresh, Organically Cultivated & Temperature-Controlled Produce",
+      "description": "Export-grade fresh vegetables sourced directly from certified APEDA farms across India, packed under strict APEDA & GlobalGAP standards.",
+      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1200&q=80",
+      "productCount": 9
+    },
+    {
+      "id": "fresh-fruits",
+      "name": "Fresh Fruits",
+      "slug": "fresh-fruits",
+      "tagline": "Sun-Ripened Premium Indian Fruits Delivered Swiftly Worldwide",
+      "description": "Hand-picked, premium export quality Indian fruits packed with natural flavor, sweetness, and nutritional value.",
+      "image": "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=1200&q=80",
+      "productCount": 4
+    },
+    {
+      "id": "aqua-products",
+      "name": "Aqua Products",
+      "slug": "aqua-products",
+      "tagline": "Sustainably Farmed & Deep-Sea Fresh Seafood Certified for Global Markets",
+      "description": "Traceable, EU & USFDA-compliant frozen shrimp and marine fish harvested from the pristine coastal waters of India.",
+      "image": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=1200&q=80",
+      "productCount": 2
+    },
+    {
+      "id": "indian-spices",
+      "name": "Indian Spices",
+      "slug": "indian-spices",
+      "tagline": "Pure, Aromatic & High-Curcumin Spices from the Spice Capital of the World",
+      "description": "Premium whole and ground spices thoroughly tested for ASTA cleanliness, volatile oil content, and heavy metals.",
+      "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1200&q=80",
+      "productCount": 15
+    }
+  ],
+  "products": [
+    {
+      "id": "green-chilli",
+      "slug": "green-chilli",
+      "categoryId": "fresh-vegetables",
+      "categoryName": "Fresh Vegetables",
+      "name": "Fresh Green Chilli",
+      "tagline": "Pungent, Vibrant Green & Extra Crisp Export Quality Chillies",
+      "heroImage": "https://images.unsplash.com/photo-1588252303782-cb80119abd6d?auto=format&fit=crop&w=1200&q=80",
+      "description": "Sourced directly from Andhra Pradesh and Maharashtra farms, our export-grade green chillies are handpicked for uniform size, vibrant shine, and long shelf life in refrigerated containers.",
+      "overview": "India is the world's largest producer and exporter of green chillies. Sharp Global Exim delivers fresh, washed, stem-on or stem-removed G4, Jwala, and Bullet chillies packed in corrugated vent boxes designed for air and sea freight.",
+      "origin": "Andhra Pradesh / Maharashtra / Gujarat, India",
+      "harvestSeason": "Year-Round (Peak: October to April)",
+      "moq": "1 Metric Ton (Air Freight) / 1 x 40ft Reefer Container (Sea Freight)",
+      "loadingCapacity": "7-8 MT in 20ft Reefer / 14-16 MT in 40ft Reefer Container",
+      "shelfLife": "21 - 30 Days at 7°C to 10°C with 85-90% Relative Humidity",
+      "exportMarkets": "UAE, Saudi Arabia, Qatar, Kuwait, Oman, UK, Germany, Netherlands, Malaysia, Singapore",
+      "qualityAssurance": "ISO 22000, APEDA Certified, Phytosanitary Certificate, GlobalGAPCompliant, Zero Chemical Residue",
+      "benefits": [
+        "Rich in Vitamin C and Antioxidants",
+        "Natural Metabolic Booster",
+        "Vibrant Pungency & Flavor Profile",
+        "Strict Temperature Control Prevents Dehydration"
+      ],
+      "varieties": [
+        { "name": "G4 Green Chilli", "desc": "Length 7-10 cm, medium spicy, high demand in Gulf and European markets." },
+        { "name": "Jwala Green Chilli", "desc": "Length 10-14 cm, slender, highly pungent, popular in ethnic international markets." },
+        { "name": "Bullet Green Chilli", "desc": "Length 4-6 cm, thick skin, intensely hot, ideal for processing and long storage." }
+      ],
+      "specifications": [
+        { "key": "Color", "value": "Deep Vibrant Green" },
+        { "key": "Length", "value": "5 cm to 14 cm (as per buyer specification)" },
+        { "key": "Pungency (Scoville)", "value": "25,000 - 60,000 SHU" },
+        { "key": "Stalk", "value": "With Stalk / Without Stalk" },
+        { "key": "Defect Rate", "value": "< 1% Max" }
+      ],
+      "packagingOptions": [
+        "3.5 kg / 4 kg / 5 kg Corrugated Boxes with Ventilation Holes",
+        "Thermocol Boxes with Ice Packs (Air Freight)",
+        "Customized Buyer Branded Cartons"
+      ],
+      "grades": ["Grade A Export Quality", "Premium Select Super Green"],
+      "applications": ["Direct Culinary Usage", "Pickling Industry", "Hot Sauce & Spice Processing"],
+      "faqs": [
+        { "q": "What is the recommended transit temperature for green chillies?", "a": "We ship green chillies at a controlled temperature of +7°C to +10°C with 85-90% humidity." },
+        { "q": "Do you provide Phytosanitary and Fumigation Certificates?", "a": "Yes, every export shipment includes APEDA Phytosanitary and official Fumigation Certificates." }
+      ],
+      "relatedProductIds": ["green-chilli-oil", "onions", "lemon"]
+    },
+    {
+      "id": "green-chilli-oil",
+      "slug": "green-chilli-oil",
+      "categoryId": "fresh-vegetables",
+      "categoryName": "Fresh Vegetables",
+      "name": "Green Chilli Oleoresin / Oil",
+      "tagline": "Concentrated Natural Pungency & Essential Extract for Food & Pharma",
+      "heroImage": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=1200&q=80",
+      "description": "Pure supercritical CO2 extracted green chilli oil retaining authentic capsaicin pungency, natural color, and aroma.",
+      "overview": "Sharp Global Exim produces international standard green chilli oleoresin and infused oils used extensively in food processing, sauces, pharmaceuticals, and seasoning industries worldwide.",
+      "origin": "Andhra Pradesh, India",
+      "harvestSeason": "Year-Round Supply",
+      "moq": "100 KG (Drums / Cans)",
+      "loadingCapacity": "18 MT in 20ft FCL Container",
+      "shelfLife": "24 Months in Sealed Drums kept in Cool Dark Storage",
+      "exportMarkets": "USA, Germany, France, Japan, South Korea, UAE",
+      "qualityAssurance": "FSSAI, ISO 9001, HACCP, Halal Certified, Kosher Certified",
+      "benefits": [
+        "100% Solvent-Free Supercritical CO2 Extraction",
+        "Consistent Capsaicin Content",
+        "High Thermal Stability for Industrial Cooking"
+      ],
+      "varieties": [
+        { "name": "Water Soluble Green Chilli Oil", "desc": "Emulsified for beverage and soup manufacturing." },
+        { "name": "Oil Soluble Green Chilli Oleoresin", "desc": "Concentrated 10% to 40% Capsaicin content for seasonings." }
+      ],
+      "specifications": [
+        { "key": "Appearance", "value": "Dark Green Viscous Liquid" },
+        { "key": "Capsaicin Content", "value": "2.5% - 10.0%" },
+        { "key": "Solubility", "value": "Soluble in Vegetable Oils & Alcohol" },
+        { "key": "Heavy Metals", "value": "Complies with EU / USFDA limits" }
+      ],
+      "packagingOptions": [
+        "20 kg / 25 kg Food Grade HDPE Drums",
+        "200 kg Epoxy-Coated Steel Drums",
+        "IBC Containers (1000 Liters)"
+      ],
+      "grades": ["Food Grade Premium", "Pharma Grade Capsaicin"],
+      "applications": ["Hot Sauce Manufacturing", "Savory Seasonings", "Topical Pain Relief Formulations"],
+      "faqs": [
+        { "q": "What is the Capsaicin standardization range?", "a": "We offer standardizations from 2.5% up to 10% pure capsaicin content." }
+      ],
+      "relatedProductIds": ["green-chilli", "turmeric", "red-chilli-spice"]
+    },
+    {
+      "id": "onions",
+      "slug": "onions",
+      "categoryId": "fresh-vegetables",
+      "categoryName": "Fresh Vegetables",
+      "name": "Fresh Indian Onions",
+      "tagline": "Globally Renowned Nashik Red, Pink & Yellow Export Onions",
+      "heroImage": "https://images.unsplash.com/photo-1618512496248-a07fe83aa8cf?auto=format&fit=crop&w=1200&q=80",
+      "description": "Pungent, firm, well-cured Indian onions harvested from Maharashtra and Gujarat, sorted automatically by size.",
+      "overview": "Indian onions are prized worldwide for their high dry matter content, sharp pungency, and robust skin layers that ensure minimal moisture loss during long ocean journeys.",
+      "origin": "Nashik, Maharashtra / Gujarat, India",
+      "harvestSeason": "Kharif (Oct-Dec) & Rabi (Jan-June)",
+      "moq": "1 x 40ft Reefer Container (28 MT)",
+      "loadingCapacity": "28 MT in 40ft High Cube Reefer Container",
+      "shelfLife": "60 - 90 Days under proper ventilation (+12°C, 65-70% Humidity)",
+      "exportMarkets": "UAE, Saudi Arabia, Malaysia, Singapore, Vietnam, Bangladesh, Oman, Sri Lanka",
+      "qualityAssurance": "APEDA Certified, Phytosanitary, Pre-shipment Weight & Quality Inspection",
+      "benefits": [
+        "High Dry Solids & Strong Natural Pungency",
+        "Thick Multi-Layered Outer Skin",
+        "Automated Mesh Bag Packaging prevents Rotting"
+      ],
+      "varieties": [
+        { "name": "Nashik Red Onion", "desc": "Deep red outer skin, size 45mm to 65mm+, intense aroma." },
+        { "name": "White Onion", "desc": "Pure white skin, high sugar content, ideal for dehydration & salads." },
+        { "name": "Yellow Onion", "desc": "Golden brown skin, mild flavor, preferred in European markets." },
+        { "name": "Pink Onion", "desc": "Medium pungency, size 35mm-55mm, popular across SE Asia." }
+      ],
+      "specifications": [
+        { "key": "Sizes Available", "value": "25-35mm (Garlic size), 35-45mm, 45-55mm, 55mm+ Premium" },
+        { "key": "Purity", "value": "99.5% Free from Sprouting & Softness" },
+        { "key": "Moisture", "value": "82% Average" }
+      ],
+      "packagingOptions": [
+        "5 kg / 10 kg / 18 kg / 25 kg / 50 kg Mesh Net Bags",
+        "Jute Bags upon buyer request"
+      ],
+      "grades": ["Export Quality Class 1", "Industrial Processing Grade"],
+      "applications": ["Culinary Industry", "Dehydration (Flakes & Powder)", "Food Service Franchises"],
+      "faqs": [
+        { "q": "What container size is used for onion shipping?", "a": "We primarily export onions in 40ft High Cube ventilated reefer containers holding 28 MT net weight." }
+      ],
+      "relatedProductIds": ["green-chilli", "rice", "lemon"]
+    },
+    {
+      "id": "rice",
+      "slug": "rice",
+      "categoryId": "fresh-vegetables",
+      "categoryName": "Fresh Vegetables",
+      "name": "Premium Indian Rice (Basmati & Non-Basmati)",
+      "tagline": "Aromatic 1121 Basmati, Sona Masuri & IR64 Long Grain Rice",
+      "heroImage": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=1200&q=80",
+      "description": "Double-polished, 100% sortexed long grain aromatic Basmati and non-Basmati rice direct from Punjab & Andhra Pradesh mills.",
+      "overview": "Sharp Global Exim is a premier rice exporter supplying authentic 1121 Extra Long Grain Basmati, Traditional Aromatic Basmati, Sona Masuri, and IR64 Parboiled Rice to top supermarket chains and wholesalers across 30+ nations.",
+      "origin": "Punjab / Haryana / Andhra Pradesh, India",
+      "harvestSeason": "October to December (Year-round processed stock)",
+      "moq": "1 x 20ft FCL (24 - 25 MT)",
+      "loadingCapacity": "25 MT in 20ft Dry Container",
+      "shelfLife": "24 Months in cool dry storage",
+      "exportMarkets": "Saudi Arabia, UAE, Qatar, Iraq, UK, USA, Canada, Australia, Germany, Nigeria",
+      "qualityAssurance": "FSSAI, ISO 22000, GMP, Phytosanitary, Bureau Veritas / SGS Inspection",
+      "benefits": [
+        "Elongation ratio up to 2.5x after cooking",
+        "100% Pure Silky Sortex Clean",
+        "Zero chalky grains & non-sticky texture"
+      ],
+      "varieties": [
+        { "name": "1121 Basmati Rice", "desc": "Average grain length 8.35mm+, unmatched aroma, Creamy Raw / Steam / Parboiled." },
+        { "name": "Traditional Basmati Rice", "desc": "Heritage aromatic Indian long grain, aged 1-2 years for peak aroma." },
+        { "name": "Sona Masuri Rice", "desc": "Lightweight, aromatic medium grain, low calorie and easily digestible." },
+        { "name": "IR64 Parboiled Rice", "desc": "Strong long grain, 5% broken rate, highly economical for bulk distribution." },
+        { "name": "Jeera Samba Rice", "desc": "Tiny aromatic grain prized for traditional Biryani preparations." }
+      ],
+      "specifications": [
+        { "key": "Average Grain Length", "value": "8.35 mm - 8.40 mm (1121 Basmati)" },
+        { "key": "Moisture", "value": "12.5% Max" },
+        { "key": "Broken Grains", "value": "1% Max (or as required)" },
+        { "key": "Chalky Grains", "value": "1% Max" },
+        { "key": "Purity", "value": "95% Minimum" }
+      ],
+      "packagingOptions": [
+        "1 kg / 2 kg / 5 kg / 10 kg / 20 kg Non-Woven & BOPP Bags",
+        "25 kg / 50 kg PP & Jute Bags",
+        "Private Label Custom Branding"
+      ],
+      "grades": ["Super Extra Long Grain", "Export Grade Premium"],
+      "applications": ["Fine Dining Hospitality", "Retail Supermarket Packs", "Government & Institutional Supplies"],
+      "faqs": [
+        { "q": "Is your rice aged prior to packing?", "a": "Yes, our premium Basmati varieties are aged between 12 to 24 months to enhance aroma and grain elongation." }
+      ],
+      "relatedProductIds": ["onions", "araku-coffee", "turmeric"]
+    },
+    {
+      "id": "araku-coffee",
+      "slug": "araku-coffee",
+      "categoryId": "fresh-vegetables",
+      "categoryName": "Fresh Vegetables",
+      "name": "Single-Origin Araku Specialty Coffee",
+      "tagline": "Organic Shade-Grown Specialty Arabica from the Eastern Ghats",
+      "heroImage": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=1200&q=80",
+      "description": "Hand-harvested at 900-1100 meters altitude in Araku Valley, offering smooth chocolatey notes, medium acidity, and velvet body.",
+      "overview": "Araku Coffee is one of India's most celebrated global specialty coffees. Grown organically by indigenous tribal farmers in micro-climates, our coffee beans score 85+ on the Specialty Coffee Association (SCA) scale.",
+      "origin": "Araku Valley, Andhra Pradesh, India",
+      "harvestSeason": "November to February",
+      "moq": "500 KG (Jute Bags with GrainPro Liner)",
+      "loadingCapacity": "19 MT in 20ft FCL Container",
+      "shelfLife": "12 Months (Green Beans) / 6 Months (Roasted Whole Bean)",
+      "exportMarkets": "France, Switzerland, Germany, USA, Japan, Australia, UAE",
+      "qualityAssurance": "Organic Certified (USDA & EU), Fairtrade, SCA Score 85+, Rainforest Alliance",
+      "benefits": [
+        "100% Organic Shade-Grown Arabica",
+        "Rich Flavor Profile: Dark Chocolate, Caramel & Wild Berry",
+        "Packed in GrainPro Bags for Humidity Control"
+      ],
+      "varieties": [
+        { "name": "Araku Green Coffee Beans", "desc": "Unroasted specialty grade beans for international micro-roasters." },
+        { "name": "Araku Roasted Whole Beans", "desc": "Artisanal medium and dark roast options for cafes and boutique retailers." }
+      ],
+      "specifications": [
+        { "key": "SCA Cupping Score", "value": "85.5 Points" },
+        { "key": "Altitude", "value": "900m - 1,100m ASL" },
+        { "key": "Screen Size", "value": "17/18 AAA Grade" },
+        { "key": "Processing Method", "value": "Washed & Sun-Dried" }
+      ],
+      "packagingOptions": [
+        "60 kg Jute Bags with Hermetic GrainPro Inner Liners",
+        "250g / 500g / 1kg Valve Pouch Retail Packages"
+      ],
+      "grades": ["Specialty Arabica Grade AAA", "Peaberry Select"],
+      "applications": ["Specialty Coffee Roasters", "Gourmet Espresso Bars", "Premium Gift Packaging"],
+      "faqs": [
+        { "q": "What is the SCA cupping score of your Araku beans?", "a": "Our single-origin Araku Arabica beans consistently achieve cupping scores between 84 and 87." }
+      ],
+      "relatedProductIds": ["coconut", "rice", "cardamom"]
+    },
+    {
+      "id": "coconut",
+      "slug": "coconut",
+      "categoryId": "fresh-vegetables",
+      "categoryName": "Fresh Vegetables",
+      "name": "Fresh & Semi-Husked Coconuts",
+      "tagline": "Nutritious, Water-Rich Tender & Fully Dried Mature Coconuts",
+      "heroImage": "https://images.unsplash.com/photo-1544378730-8b5104b18790?auto=format&fit=crop&w=1200&q=80",
+      "description": "Freshly harvested from Pollachi and Coastal Andhra plantations, offering high oil content, natural sweetness, and heavy weight.",
+      "overview": "India is a world leader in coconut cultivation. Sharp Global Exim exports tender green coconuts, mature brown semi-husked coconuts, desiccated coconut powder, and coconut shell charcoal briquettes worldwide.",
+      "origin": "Pollachi, Tamil Nadu / Coastal Andhra Pradesh, India",
+      "harvestSeason": "Year-Round Continuous Supply",
+      "moq": "1 x 40ft High Cube Container (approx. 45,000 to 50,000 nuts)",
+      "loadingCapacity": "2,000 Bags (50kg each) in 40ft HC Container",
+      "shelfLife": "50 - 65 Days at 12°C - 15°C",
+      "exportMarkets": "UAE, Saudi Arabia, Qatar, UK, Netherlands, Spain, USA",
+      "qualityAssurance": "Coconut Development Board (CDB) Certified, Phytosanitary Inspection",
+      "benefits": [
+        "Heavy Nut Weight (550g to 650g average)",
+        "High Coconut Water Volume & Creamy Flesh",
+        "Clean Semi-Husked Trim prevents mold formation"
+      ],
+      "varieties": [
+        { "name": "Tender Green Coconut", "desc": "Rich in natural electrolytes, 350-500ml sweet water per nut." },
+        { "name": "Mature Brown Coconut", "desc": "High copra content, ideal for oil extraction and culinary rasping." },
+        { "name": "Semi-Husked Coconut", "desc": "Trimmed outer husk for reduced weight and optimal freight costs." },
+        { "name": "Fully Husked Coconut", "desc": "Completely peeled nut ready for retail supermarket shelves." },
+        { "name": "Dried Coconut / Copra", "desc": "Sun-dried high oil kernel for commercial pressing." },
+        { "name": "Coconut Shell & Husk Products", "desc": "Activated carbon shells and eco-friendly Coco Coir Pith blocks." }
+      ],
+      "specifications": [
+        { "key": "Average Weight", "value": "550 grams - 650 grams per nut" },
+        { "key": "Nut Size", "value": "12 to 14 inches circumference" },
+        { "key": "Oil Content", "value": "63% Minimum in Copra" },
+        { "key": "Free From", "value": "Fungal infection, cracking & leakage" }
+      ],
+      "packagingOptions": [
+        "13 kg / 25 kg PP Mesh Bags (25 to 50 nuts per bag)",
+        "Corrugated Boxes for Tender Coconuts"
+      ],
+      "grades": ["Grade A Super Heavy", "Grade B Commercial"],
+      "applications": ["Beverage & Hydration Industry", "Confectionery & Bakery", "Cosmetics & Cooking Oil Extraction"],
+      "faqs": [
+        { "q": "How many nuts fit in a 40ft High Cube container?", "a": "A 40ft container typically accommodates between 45,000 to 48,000 semi-husked nuts packed in PP mesh bags." }
+      ],
+      "relatedProductIds": ["araku-coffee", "lemon", "mango"]
+    },
+    {
+      "id": "lemon",
+      "slug": "lemon",
+      "categoryId": "fresh-vegetables",
+      "categoryName": "Fresh Vegetables",
+      "name": "Fresh Yellow & Kagzi Lime",
+      "tagline": "Juicy, Thin-Skinned & High Citric Export Lemons",
+      "heroImage": "https://images.unsplash.com/photo-1534531141161-e4ea27141d1c?auto=format&fit=crop&w=1200&q=80",
+      "description": "Juicy, vibrant yellow and thin-skinned Kagzi limes sourced from Andhra Pradesh and Gujarat, sorted by skin texture and juice content.",
+      "overview": "Indian Kagzi Lemons are renowned for their intense citrus fragrance and exceptional juice percentage (up to 45%). Sharp Global Exim ships pre-washed, waxed, and size-graded lemons under temperature-controlled logistics.",
+      "origin": "Andhra Pradesh / Maharashtra / Gujarat, India",
+      "harvestSeason": "Year-Round (Peak: February to August)",
+      "moq": "1 x 20ft Reefer Container (12 MT)",
+      "loadingCapacity": "12 MT in 20ft Reefer / 24 MT in 40ft Reefer",
+      "shelfLife": "40 Days at +8°C to +10°C with 85% Humidity",
+      "exportMarkets": "UAE, Saudi Arabia, Qatar, Kuwait, Oman, Maldives, Malaysia",
+      "qualityAssurance": "GlobalGAP, APEDA Certified, Food Grade Wax Treatment",
+      "benefits": [
+        "Thin outer peel yields maximum juice",
+        "High natural Citric Acid & Vitamin C",
+        "Food grade natural wax coating extends shelf life"
+      ],
+      "varieties": [
+        { "name": "Kagzi Lemon", "desc": "Small to medium, paper-thin skin, extremely juicy." },
+        { "name": "Eureka Lemon", "desc": "Oblong, glossy yellow peel, seedless characteristics." },
+        { "name": "Meyer Lemon", "desc": "Slightly sweeter citrus note, smooth skin." },
+        { "name": "Seedless Green Lime", "desc": "High acidity lime for cocktail bars and hospitality." }
+      ],
+      "specifications": [
+        { "key": "Juice Content", "value": "40% - 45% Minimum" },
+        { "key": "Diameter Size", "value": "35mm - 55mm" },
+        { "key": "Peel Thickness", "value": "1.5mm - 2.5mm Thin Peel" }
+      ],
+      "packagingOptions": [
+        "6 kg / 7 kg / 10 kg Corrugated Ventilated Boxes",
+        "Net Bag Mesh Packs"
+      ],
+      "grades": ["Export Quality Class A", "Select Premium Waxed"],
+      "applications": ["Beverage & Culinary", "HORECA Sector", "Citric Processing"],
+      "faqs": [
+        { "q": "Are the lemons waxed before packing?", "a": "Yes, we apply a light layer of USFDA/EU food-grade plant wax to preserve moisture and shine during transit." }
+      ],
+      "relatedProductIds": ["green-chilli", "onions", "drumstick-moringa"]
+    },
+    {
+      "id": "drumstick-moringa",
+      "slug": "drumstick-moringa",
+      "categoryId": "fresh-vegetables",
+      "categoryName": "Fresh Vegetables",
+      "name": "Fresh Drumstick & Moringa Products",
+      "tagline": "Nutrient-Dense Superfood Pods & Pure Organic Moringa Powder",
+      "heroImage": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1200&q=80",
+      "description": "Straight, fleshy, tender green PKM-1 Moringa pods and organic leaf powders packed with antioxidants and essential amino acids.",
+      "overview": "Moringa Oleifera (Drumstick) grown in Tamil Nadu and Andhra Pradesh is acclaimed global superfood. Sharp Global Exim exports tender fresh pods as well as solar-dehydrated leaf powder to health food brands worldwide.",
+      "origin": "Tamil Nadu / Andhra Pradesh, India",
+      "harvestSeason": "Year-Round Supply",
+      "moq": "500 KG (Air Freight) / 1 x 20ft Reefer (Sea Freight)",
+      "loadingCapacity": "7 MT in 20ft Reefer / 14 MT in 40ft Reefer",
+      "shelfLife": "14 Days at +10°C (Fresh Pods) / 24 Months (Powder)",
+      "exportMarkets": "USA, Canada, UK, Germany, UAE, Malaysia, Singapore, Australia",
+      "qualityAssurance": "USDA Organic, ISO 22000, Non-GMO Certified, Heavy Metal Free",
+      "benefits": [
+        "Fleshy, tender, non-fibrous interior",
+        "Contains 90+ Nutrients & 46 Antioxidants",
+        "Controlled cold chain preserves bright green color"
+      ],
+      "varieties": [
+        { "name": "PKM-1 Tender Fresh Pods", "desc": "Uniform length 45-60cm, deep green, high flesh ratio." },
+        { "name": "Organic Moringa Leaf Powder", "desc": "Micro-milled 80-100 mesh green powder for nutraceuticals." }
+      ],
+      "specifications": [
+        { "key": "Pod Length", "value": "45 cm to 65 cm" },
+        { "key": "Thickness", "value": "1.5 cm to 2.5 cm" },
+        { "key": "Powder Mesh Size", "value": "80 Mesh Fine" }
+      ],
+      "packagingOptions": [
+        "5 kg / 10 kg Ventilated Cartons (Fresh Drumsticks)",
+        "25 kg Vacuum-Sealed Foil Drums (Moringa Powder)"
+      ],
+      "grades": ["Grade A Tender Pods", "Superfood Pharma Powder Grade"],
+      "applications": ["Nutraceutical Supplements", "Asian & South Indian Cuisine", "Herbal Tea Blends"],
+      "faqs": [
+        { "q": "Do you offer organic certified Moringa powder?", "a": "Yes, our Moringa powder holds USDA Organic and EU Organic certifications with full batch lab testing." }
+      ],
+      "relatedProductIds": ["leafy-vegetables", "lemon", "turmeric"]
+    },
+    {
+      "id": "leafy-vegetables",
+      "slug": "leafy-vegetables",
+      "categoryId": "fresh-vegetables",
+      "categoryName": "Fresh Vegetables",
+      "name": "Fresh Exotic & Indian Leafy Vegetables",
+      "tagline": "Hydroponic & Field-Fresh Farm Greens Shipped via Express Cold Chain",
+      "heroImage": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=1200&q=80",
+      "description": "Crisp, ozone-washed Spinach, Cilantro, Mint, Curry Leaves, Moringa Leaves, and Fenugreek shipped via express air freight.",
+      "overview": "Sharp Global Exim specializes in express air-freight export of fresh leafy herbs and greens packed in modified atmosphere packaging (MAP) to guarantee garden-fresh crispness upon arrival.",
+      "origin": "Telangana / Maharashtra / Karnataka, India",
+      "harvestSeason": "Year-Round Daily Harvest",
+      "moq": "250 KG (Air Cargo Express)",
+      "loadingCapacity": "Custom Air Freight Pallets (LD3 / ULD Containers)",
+      "shelfLife": "7 - 10 Days at +2°C to +4°C with MAP Technology",
+      "exportMarkets": "UAE, Qatar, Saudi Arabia, Kuwait, UK, Singapore",
+      "qualityAssurance": "GlobalGAP, APEDA, Zero Pesticide Residue Certified",
+      "benefits": [
+        "Ozone-washed & Hydro-cooled immediately after harvest",
+        "Modified Atmosphere Packaging (MAP) retards respiration",
+        "100% Free from soil particles and insects"
+      ],
+      "varieties": [
+        { "name": "Fresh Curry Leaves", "desc": "Intense aroma, dark green leaves, long air-freight shelf life." },
+        { "name": "Fresh Mint (Pudina)", "desc": "Large leaves, strong menthol fragrance." },
+        { "name": "Fresh Cilantro / Coriander", "desc": "Clean root-attached or rootless bunches." },
+        { "name": "Fresh Spinach & Fenugreek", "desc": "Tender green leaves packed in thermocol crates with ice gel packs." },
+        { "name": "Amaranth Leaves", "desc": "Red and green varieties for specialized ethnic markets." }
+      ],
+      "specifications": [
+        { "key": "Washing Process", "value": "Triple Ozone Bubble Wash" },
+        { "key": "Moisture Level", "value": "Surface Dried via Centrifugal De-waterer" },
+        { "key": "Packaging Type", "value": "Thermocol Boxes with Dry Gel Ice Packs" }
+      ],
+      "packagingOptions": [
+        "100g / 250g Retail Clamshell Trays",
+        "3 kg / 5 kg Thermocol Air Freight Crates"
+      ],
+      "grades": ["Grade A Air-Freight Superior"],
+      "applications": ["Supermarket Retail Produce", "Restaurant & Culinary Chains"],
+      "faqs": [
+        { "q": "How do you maintain freshness during air cargo shipping?", "a": "We use thermocol insulated boxes pre-cooled with food-grade gel ice packs and MAP modified atmosphere bags." }
+      ],
+      "relatedProductIds": ["green-chilli", "drumstick-moringa", "lemon"]
+    },
+    {
+      "id": "mango",
+      "slug": "mango",
+      "categoryId": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "name": "King of Fruits - Premium Indian Mangoes",
+      "tagline": "GI-Tagged Alphonso, Kesar, Banganapalli & Totapuri Mangoes",
+      "heroImage": "https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=1200&q=80",
+      "description": "Naturally ripened GI-tagged Ratnagiri Alphonso, Gujarat Kesar, and Andhra Banganapalli mangoes treated in APEDA Vapour Heat & Irradiation plants.",
+      "overview": "Indian mangoes are unmatched in sweetness, aroma, and rich golden pulp texture. Sharp Global Exim exports quarantine-compliant mangoes to USA, Japan, Europe, and Middle East with full trace-ability back to single orchards.",
+      "origin": "Ratnagiri, Maharashtra / Gujarat / Andhra Pradesh, India",
+      "harvestSeason": "March to July",
+      "moq": "500 KG (Air Freight) / 1 x 20ft Reefer Container",
+      "loadingCapacity": "8 MT in 20ft Reefer / 1,200 Cartons per Air Pallet",
+      "shelfLife": "14 - 21 Days at +12°C",
+      "exportMarkets": "USA, UK, UAE, Saudi Arabia, Germany, Japan, South Korea, Canada, Australia",
+      "qualityAssurance": "Vapour Heat Treated (VHT), Irradiation Certified (for US market), APEDA Phytosanitary",
+      "benefits": [
+        "Original GI-Tagged Ratnagiri & Devgad Alphonso",
+        "Vapor Heat & Gamma Irradiation Treated for USDA & MAFF Japan compliance",
+        "Naturally ripened without Calcium Carbide"
+      ],
+      "varieties": [
+        { "name": "Ratnagiri Alphonso", "desc": "Golden saffron color, buttery texture, intense signature fragrance." },
+        { "name": "Gujarat Kesar", "desc": "Saffron-colored pulp, sweet juice, high shelf resilience." },
+        { "name": "Banganapalli (Benishan)", "desc": "Large size (350-500g), firm fibreless pulp, pleasant sweetness." },
+        { "name": "Totapuri", "desc": "Oblong shape, tangy-sweet flavor, world standard for mango pulp processing." }
+      ],
+      "specifications": [
+        { "key": "Brix (Sweetness)", "value": "18° to 22° Brix (Peak Ripeness)" },
+        { "key": "Weight per Fruit", "value": "Alphonso: 220g-280g | Banganapalli: 350g-500g" },
+        { "key": "Treatment", "value": "Hot Water Treatment / VHT / Irradiation" }
+      ],
+      "packagingOptions": [
+        "2.5 kg / 3 kg / 5 kg Export Corrugated Cartons with Foam Netting",
+        "Individual Fruit Net Protection"
+      ],
+      "grades": ["Grade A GI Certified Export Class"],
+      "applications": ["Gourmet Fresh Fruit Retail", "Juice & Pulp Processing", "Luxury Gift Boxes"],
+      "faqs": [
+        { "q": "Are your mangoes approved for export to the USA and Japan?", "a": "Yes, we operate through APEDA certified Irradiation facilities for USA and VHT facilities for Japan and Australia." }
+      ],
+      "relatedProductIds": ["grapes", "banana", "oranges"]
+    },
+    {
+      "id": "grapes",
+      "slug": "grapes",
+      "categoryId": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "name": "Fresh Export Table Grapes",
+      "tagline": "Crisp Thomson Seedless, Flame Seedless & Black Sonaka Grapes",
+      "heroImage": "https://images.unsplash.com/photo-1596368708356-6e1e1025ee72?auto=format&fit=crop&w=1200&q=80",
+      "description": "Sweet, crunchy white and red seedless table grapes from Nashik, packed under GrapeNet barcode traceability.",
+      "overview": "India's Nashik region produces world-class table grapes. Sharp Global Exim exports premium Thompson Seedless, Flame Seedless, and Black Seedless grapes tested under strict MRL (Maximum Residue Limit) protocols for Europe and UK.",
+      "origin": "Nashik, Maharashtra, India",
+      "harvestSeason": "December to April",
+      "moq": "1 x 40ft Reefer Container (14 MT / 2,400 Cartons)",
+      "loadingCapacity": "14 MT in 40ft Reefer Container",
+      "shelfLife": "60 Days at 0°C to +1°C with SO2 Pad Moisture Control",
+      "exportMarkets": "Netherlands, Germany, UK, UAE, Saudi Arabia, Russia, China, Canada",
+      "qualityAssurance": "GrapeNet Traceable, GlobalGAP, BRC Certified Packing House, MRL Tested",
+      "benefits": [
+        "100% GrapeNet Barcode Traceability to farm level",
+        "Crisp berry firmness and high sugar content (16°+ Brix)",
+        "SO2 dual-release sheets prevent Botrytis decay"
+      ],
+      "varieties": [
+        { "name": "Thompson Seedless (White)", "desc": "Amber green berries, 16mm-18mm diameter, crunchy & sweet." },
+        { "name": "Flame Seedless (Red)", "desc": "Vibrant ruby red berries, firm texture, balanced sweet-tart ratio." },
+        { "name": "Black Sonaka / Sharad", "desc": "Elongated dark purple berries with rich natural sweetness." }
+      ],
+      "specifications": [
+        { "key": "Berry Diameter", "value": "16 mm to 22 mm+" },
+        { "key": "Brix Level", "value": "16° Brix Minimum" },
+        { "key": "Bunch Weight", "value": "350g to 700g" }
+      ],
+      "packagingOptions": [
+        "500g Punnets in 4.5 kg / 5 kg Master Cartons (10 Punnets/Carton)",
+        "5 kg Carry Bag Cartons"
+      ],
+      "grades": ["Super Select European Grade A"],
+      "applications": ["Supermarket Retail Punnets", "Food Service & Hospitality"],
+      "faqs": [
+        { "q": "What is GrapeNet certification?", "a": "GrapeNet is an APEDA internet-based traceability system that guarantees zero prohibited pesticide residues." }
+      ],
+      "relatedProductIds": ["mango", "banana", "oranges"]
+    },
+    {
+      "id": "banana",
+      "slug": "banana",
+      "categoryId": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "name": "Fresh Cavendish & Specialty Bananas",
+      "tagline": "Grand Naine (G9), Elachi & Red Exotic Bananas",
+      "heroImage": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=1200&q=80",
+      "description": "Uniform green Cavendish G9 bananas harvested at exact calibration, packed in vacuum poly bags for long ocean freight.",
+      "overview": "India is the world's largest producer of bananas. Sharp Global Exim supplies top-grade G9 Cavendish bananas that arrive fresh and turn into golden, sweet bananas upon controlled ripening in destination chambers.",
+      "origin": "Maharashtra / Andhra Pradesh / Gujarat, India",
+      "harvestSeason": "Year-Round Continuous Supply",
+      "moq": "1 x 40ft Reefer Container (20 MT / 1,540 Cartons)",
+      "loadingCapacity": "20 MT (1,540 Cartons of 13 kg) in 40ft Reefer",
+      "shelfLife": "35 - 45 Days at +13.5°C Green Condition",
+      "exportMarkets": "UAE, Saudi Arabia, Qatar, Oman, Iran, Iraq, Uzbekistan, Russia",
+      "qualityAssurance": "GlobalGAP, APEDA, Pre-cooling & Controlled Atmosphere Freight",
+      "benefits": [
+        "Strict calibration measurement (39 to 46 mm)",
+        "Packed in 0.05mm High-Density Vacuum Polybags with Ethylene Absorbers",
+        "Washed in foam water to eliminate latex stains"
+      ],
+      "varieties": [
+        { "name": "Grand Naine (G9 Cavendish)", "desc": "Standard export banana, finger length 18-22cm, thick peel." },
+        { "name": "Yelakki / Elachi Banana", "desc": "Small aroma-rich miniature banana with honey sweetness." },
+        { "name": "Red Banana", "desc": "Exotic reddish-purple skin, high beta-carotene & creamy flavor." }
+      ],
+      "specifications": [
+        { "key": "Finger Length", "value": "18 cm to 22 cm Minimum" },
+        { "key": "Calibration", "value": "39 mm to 46 mm" },
+        { "key": "Hands per Carton", "value": "4, 5, 6 hands or cluster pack" }
+      ],
+      "packagingOptions": [
+        "13.5 kg Net Weight Telescopic Cartons",
+        "7 kg Mini Cartons for Yelakki Bananas"
+      ],
+      "grades": ["Class 1 Premium Export Grade"],
+      "applications": ["Commercial Ripening Plants", "Supermarket Chains"],
+      "faqs": [
+        { "q": "At what temperature are green bananas transported?", "a": "G9 Bananas are transported in reefer containers strictly maintained at +13.5°C to prevent chilling injury." }
+      ],
+      "relatedProductIds": ["mango", "grapes", "oranges"]
+    },
+    {
+      "id": "oranges",
+      "slug": "oranges",
+      "categoryId": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "name": "Fresh Citrus - Nagpur & Coorg Oranges",
+      "tagline": "Juicy GI-Tagged Nagpur Mandarins & Sweet Mosambi (Sweet Lime)",
+      "heroImage": "https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?auto=format&fit=crop&w=1200&q=80",
+      "description": "Easy-peel, sweet, juicy Nagpur Mandarins and Coorg Oranges pre-washed, fungicides treated, and wax-polished.",
+      "overview": "Nagpur Mandarins are celebrated globally for their rich aromatic juice and effortless peeling. Sharp Global Exim packs export-quality citrus in ventilated master cartons for Middle Eastern and Asian markets.",
+      "origin": "Nagpur, Maharashtra / Coorg, Karnataka, India",
+      "harvestSeason": "Ambia Bahar (Oct-Dec) & Mrig Bahar (Feb-April)",
+      "moq": "1 x 40ft Reefer Container (24 MT)",
+      "loadingCapacity": "24 MT in 40ft High Cube Reefer",
+      "shelfLife": "45 Days at +6°C to +8°C",
+      "exportMarkets": "UAE, Saudi Arabia, Qatar, Bangladesh, Sri Lanka, Malaysia",
+      "qualityAssurance": "APEDA Certified, Post-Harvest Fungicidal Wash & Natural Waxing",
+      "benefits": [
+        "High juice content (> 45%)",
+        "Easy-peel thin skin with vibrant orange hue",
+        "Wax coating retains internal moisture"
+      ],
+      "varieties": [
+        { "name": "Nagpur Mandarin Orange", "desc": "Famous GI-tagged sweet orange with loose peel and high juice." },
+        { "name": "Coorg Orange", "desc": "Intense citrus fragrance, golden yellow peel." },
+        { "name": "Mosambi (Sweet Lime)", "desc": "Mild sweet non-acidic citrus, highly refreshing." }
+      ],
+      "specifications": [
+        { "key": "Diameter Size", "value": "60 mm to 85 mm (Count 64 / 72 / 88 / 100)" },
+        { "key": "Juice Percentage", "value": "45% Minimum" },
+        { "key": "TSS (Brix)", "value": "10° to 12° Brix" }
+      ],
+      "packagingOptions": [
+        "10 kg / 15 kg Corrugated Ventilated Master Cartons",
+        "Plastic Mesh Net Bags"
+      ],
+      "grades": ["Grade A GI Export Select"],
+      "applications": ["Juice Processing Plants", "Retail Supermarkets"],
+      "faqs": [
+        { "q": "What seasons are Nagpur oranges available?", "a": "Nagpur oranges have two harvest peaks: October to December and February to April." }
+      ],
+      "relatedProductIds": ["mango", "grapes", "banana"]
+    },
+    {
+      "id": "shrimp",
+      "slug": "shrimp",
+      "categoryId": "aqua-products",
+      "categoryName": "Aqua Products",
+      "name": "Frozen Indian Vannamei & Black Tiger Shrimp",
+      "tagline": "Sustainably Farmed BAP & EU-Certified Frozen Prawns",
+      "heroImage": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=1200&q=80",
+      "description": "Head-on, headless, peeled deveined (PD/PDI) IQF and block frozen Vannamei & Black Tiger shrimp from Andhra coastal farms.",
+      "overview": "India is the largest supplier of Vannamei shrimp to the USA and Europe. Sharp Global Exim delivers fully traceable, antibiotic-free frozen shrimp processed in BRC and USFDA approved state-of-the-art freezing plants.",
+      "origin": "Andhra Pradesh / Odisha, India",
+      "harvestSeason": "Year-Round Harvest",
+      "moq": "1 x 40ft Reefer Container (25 MT / 18,000 kg Net)",
+      "loadingCapacity": "25 MT in 40ft Reefer Container (-18°C)",
+      "shelfLife": "24 Months at -18°C or Below",
+      "exportMarkets": "USA, Vietnam, China, Japan, EU (Belgium, Netherlands, France), UAE",
+      "qualityAssurance": "USFDA Approved, BRC Grade AA, BAP 4-Star Certified, EU Approved Plant",
+      "benefits": [
+        "100% Antibiotic Residue Free (Chloramphenicol & Nitrofuran Tested)",
+        "Individually Quick Frozen (IQF) / Semi-IQF / Block Frozen",
+        "Strict glaze weight transparency (0% to 20% Glaze as specified)"
+      ],
+      "varieties": [
+        { "name": "Vannamei Whiteleg Shrimp", "desc": "Sweet tender meat, counts 16/20 to 91/110." },
+        { "name": "Black Tiger Shrimp (Penaeus monodon)", "desc": "Large size, firm texture, distinctive tiger stripes, premium pricing." },
+        { "name": "Pink & Brown Marine Shrimp", "desc": "Wild-caught oceanic shrimp for specialized culinary buyers." }
+      ],
+      "specifications": [
+        { "key": "Processing Types", "value": "HLSO, H组织, PD, PDEV, EZ Peel, Breaded" },
+        { "key": "Counts (per lb)", "value": "16/20, 21/25, 26/30, 31/40, 41/50, 51/60, 61/70" },
+        { "key": "Freezing Method", "value": "IQF (Individually Quick Frozen) / Block Frozen" }
+      ],
+      "packagingOptions": [
+        "1 kg / 2 kg Printed Retail Rider Bags in 10 kg Master Carton",
+        "1.8 kg / 2 kg Ice Block Cartons"
+      ],
+      "grades": ["BAP 4-Star Export Grade A"],
+      "applications": ["Seafood Wholesalers", "Supermarket Chains", "Hospitality & Restaurant Chains"],
+      "faqs": [
+        { "q": "What certifications do your shrimp processing plants hold?", "a": "Our facilities carry BAP 4-Star, BRC Grade AA, USFDA green ticket, and EU approval." }
+      ],
+      "relatedProductIds": ["fish", "green-chilli-oil", "turmeric"]
+    },
+    {
+      "id": "fish",
+      "slug": "fish",
+      "categoryId": "aqua-products",
+      "categoryName": "Aqua Products",
+      "name": "Frozen Sea & Freshwater Fish",
+      "tagline": "Wild-Caught King Mackerel, Pomfret, Tuna, Rohu & Tilapia",
+      "heroImage": "https://images.unsplash.com/photo-1534483509719-3feaee7c30da?auto=format&fit=crop&w=1200&q=80",
+      "description": "Seawater fresh King Mackerel, Silver/Black Pomfret, Yellowfin Tuna, and freshwater Rohu/Tilapia processed at coastal ports.",
+      "overview": "India's extensive 7,500km coastline provides rich marine resources. Sharp Global Exim exports whole round, gutted, and fillet fish blast-frozen within hours of landing to preserve ocean flavor.",
+      "origin": "Kochi, Kerala / Gujarat / Andhra Pradesh, India",
+      "harvestSeason": "Year-Round (Excluding monsoon breeding moratorium)",
+      "moq": "1 x 40ft Reefer Container (27 MT)",
+      "loadingCapacity": "27 MT in 40ft High Cube Reefer (-18°C)",
+      "shelfLife": "24 Months at -18°C Deep Frozen",
+      "exportMarkets": "UAE, Saudi Arabia, China, Thailand, Malaysia, USA, UK, Egypt",
+      "qualityAssurance": "MPEDA Certified, EIA Approved, HACCP Compliant",
+      "benefits": [
+        "Blast frozen at sea / landing harbor (-40°C blast)",
+        "Zero chemical preservatives or sodium tripolyphosphate (STPP) abuse",
+        "Custom gutting, scaling, and filleting available"
+      ],
+      "varieties": [
+        { "name": "King Mackerel (Surmai)", "desc": "Steaks, whole round, sizes 1-3kg, 3-5kg, 5kg+." },
+        { "name": "Silver & Black Pomfret", "desc": "Highly valued delicacy, sizes 100-200g, 200-300g, 300-500g, 500g+." },
+        { "name": "Indian Mackerel", "desc": "High Omega-3 sea fish, counts 4-6, 6-8, 8-10 per kg." },
+        { "name": "Yellowfin Tuna", "desc": "Loins and G&S (Gutted & Scaled) for sashimi and canning." },
+        { "name": "Rohu & Catla (Freshwater)", "desc": "Scaled, gutted, IQF cut steaks for ethnic markets." },
+        { "name": "Tilapia", "desc": "Skinless boneless IQF fillets 3-5 oz, 5-7 oz." }
+      ],
+      "specifications": [
+        { "key": "Freezing Technology", "value": "Blast Freezing (-40°C) / Plate Freezing" },
+        { "key": "Glazing", "value": "0% to 10% Protective Water Glaze" },
+        { "key": "Catch Method", "value": "Wild Purse Seine / Deep Sea Trawl / Farmed" }
+      ],
+      "packagingOptions": [
+        "10 kg / 20 kg Master Cartons (IWP - Individually Wrapped Polymer)",
+        "1 kg Retail Bags"
+      ],
+      "grades": ["Grade A Ocean Fresh Export"],
+      "applications": ["Supermarket Frozen Aisles", "Fish Processing Plants", "Catering & Restaurants"],
+      "faqs": [
+        { "q": "Are your fish chemical-free?", "a": "Yes, all our fish products undergo strict ELISA testing to guarantee zero formalin, ammonia, or antibiotics." }
+      ],
+      "relatedProductIds": ["shrimp", "green-chilli", "rice"]
+    },
+    {
+      "id": "turmeric",
+      "slug": "turmeric",
+      "categoryId": "indian-spices",
+      "categoryName": "Indian Spices",
+      "name": "High-Curcumin Turmeric Finger & Powder",
+      "tagline": "Golden Spice with 3% to 5.5% Natural Curcumin Content",
+      "heroImage": "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=1200&q=80",
+      "description": "Double-polished Nizamabad & Salem golden turmeric fingers and steam-sterilized high-curcumin turmeric powder.",
+      "overview": "Indian Turmeric is internationally acclaimed for its brilliant golden yellow hue and intense therapeutic curcumin content. Sharp Global Exim exports raw fingers, bulb turmeric, and micronized powders meeting ASTA and ETO-free standards.",
+      "origin": "Nizamabad, Telangana / Erode & Salem, Tamil Nadu, India",
+      "harvestSeason": "January to April",
+      "moq": "1 x 20ft FCL Container (18 MT)",
+      "loadingCapacity": "18 MT in 20ft FCL Container",
+      "shelfLife": "24 Months in cool dry warehouse",
+      "exportMarkets": "USA, Germany, UK, Japan, UAE, Saudi Arabia, Netherlands, Australia, Canada",
+      "qualityAssurance": "Spice Board of India Certified, ASTA Clean, ETO Free, Steam Sterilized",
+      "benefits": [
+        "High Curcumin range from 3.0% up to 5.5%",
+        "Steam Sterilized for low micro-counts (Salmonella / E. Coli Negative)",
+        "Double polished fingers with zero synthetic color additions"
+      ],
+      "varieties": [
+        { "name": "Salem Turmeric Finger", "desc": "Bright yellow color, high curcumin (4.5%+), premium grade." },
+        { "name": "Nizamabad Turmeric Finger", "desc": "Uniform thickness, deep orange-yellow, ideal for grinding mills." },
+        { "name": "Pure Turmeric Powder", "desc": "100 mesh steam-sterilized ground powder with guaranteed curcumin." }
+      ],
+      "specifications": [
+        { "key": "Curcumin Content", "value": "3.0% to 5.5% (HPLC Tested)" },
+        { "key": "Moisture", "value": "10% Max" },
+        { "key": "Extranous Matter", "value": "0.5% Max" },
+        { "key": "Total Ash", "value": "7% Max" }
+      ],
+      "packagingOptions": [
+        "25 kg / 50 kg PP / Jute Bags with Inner Poly Liner",
+        "25 kg Craft Paper Bags (Powder)"
+      ],
+      "grades": ["Finger Double Polished Grade A", "Pure Ground Pharma Grade"],
+      "applications": ["Nutraceutical & Curcumin Extraction", "Food Seasonings & Curry Powders", "Cosmetics & Functional Beverages"],
+      "faqs": [
+        { "q": "Do you provide ETO-free and Steam-Sterilized turmeric?", "a": "Yes, all European and US shipments are steam-sterilized without Ethylene Oxide (ETO) treatment." }
+      ],
+      "relatedProductIds": ["red-chilli-spice", "black-pepper", "cardamom"]
+    },
+    {
+      "id": "red-chilli-spice",
+      "slug": "red-chilli-spice",
+      "categoryId": "indian-spices",
+      "categoryName": "Indian Spices",
+      "name": "Dry Red Chilli (S17 Teja, Sannam S4, Byadgi)",
+      "tagline": "Fiery Heat (Teja) & Deep Red ASTA Color (Byadgi) Chillies",
+      "heroImage": "https://images.unsplash.com/photo-1588252303782-cb80119abd6d?auto=format&fit=crop&w=1200&q=80",
+      "description": "Sun-dried whole red chillies with stem / stemless, crushed chilli flakes, and high-ASTA red chilli powder from Guntur.",
+      "overview": "Guntur in Andhra Pradesh is the red chilli capital of the world. Sharp Global Exim supplies top varieties including S17 Teja (high pungency), Byadgi (high color, low heat), and S4 Sannam to spice blenders and extractors globally.",
+      "origin": "Guntur, Andhra Pradesh / Byadgi, Karnataka, India",
+      "harvestSeason": "February to May",
+      "moq": "1 x 40ft HC Container (14 MT Whole / 24 MT Powder)",
+      "loadingCapacity": "14 MT Whole Chilli / 24 MT Powder in 40ft HC Container",
+      "shelfLife": "24 Months in cool dry storage",
+      "exportMarkets": "China, Vietnam, USA, UAE, Thailand, Malaysia, Sri Lanka, Spain",
+      "qualityAssurance": "Spices Board India, Aflatoxin Tested (< 5 ppb), ASTA Color Standardized",
+      "benefits": [
+        "Guaranteed Aflatoxin and Sudan Red Dye Free",
+        "High Pungency S17 Teja (70,000 to 100,000 SHU)",
+        "Rich ASTA Color Byadgi (120 to 160 ASTA)"
+      ],
+      "varieties": [
+        { "name": "S17 Teja Red Chilli", "desc": "Extremely hot (75,000-100,000 SHU), bright red, high seed ratio." },
+        { "name": "Byadgi Red Chilli", "desc": "Deep crimson color (130-160 ASTA), mild pungency, famous for paprika extract." },
+        { "name": "Sannam S4 Red Chilli", "desc": "Medium heat (35,000-40,000 SHU), most widely exported general-purpose chilli." },
+        { "name": "Red Chilli Powder & Flakes", "desc": "Custom mesh size ground powder and pizza/sauce flakes." }
+      ],
+      "specifications": [
+        { "key": "Pungency (Scoville)", "value": "20,000 SHU (Byadgi) to 100,000 SHU (Teja)" },
+        { "key": "ASTA Color Value", "value": "60 ASTA to 160 ASTA" },
+        { "key": "Stem Type", "value": "With Stem / Stemless / Cut Stem" },
+        { "key": "Aflatoxin", "value": "< 5 ppb (EU Compliant)" }
+      ],
+      "packagingOptions": [
+        "10 kg / 25 kg Compressed Bales or PP Bags",
+        "25 kg Paper Bags for Powder"
+      ],
+      "grades": ["Export Quality Stemless Grade A", "Industrial Grinding Grade"],
+      "applications": ["Paprika & Oleoresin Extraction", "Hot Sauce & Oleo Industry", "Spice Grinding & Curry Blends"],
+      "faqs": [
+        { "q": "What is the difference between S17 Teja and Byadgi?", "a": "S17 Teja provides intense fiery heat (up to 100k SHU), whereas Byadgi provides rich red color with very mild spice." }
+      ],
+      "relatedProductIds": ["turmeric", "black-pepper", "cumin-seeds"]
+    },
+    {
+      "id": "black-pepper",
+      "slug": "black-pepper",
+      "categoryId": "indian-spices",
+      "categoryName": "Indian Spices",
+      "name": "Malabar Black Pepper (Tellicherry & MG1)",
+      "tagline": "King of Spices - Bold Tellicherry Extra Bold (TGSEB) Black Pepper",
+      "heroImage": "https://images.unsplash.com/photo-1509358271058-acd05cc93898?auto=format&fit=crop&w=1200&q=80",
+      "description": "Sun-dried Malabar Garbled (MG1) and Tellicherry Extra Bold (TGSEB 4.75mm+) black peppercorns from Kerala hills.",
+      "overview": "Malabar Black Pepper from the Western Ghats of Kerala is globally recognized as the finest pepper in existence. Sharp Global Exim exports dense, aromatic, high-piperine peppercorns cleaned with spiral gravity separators.",
+      "origin": "Idukki & Wayanad, Kerala, India",
+      "harvestSeason": "December to March",
+      "moq": "1 x 20ft FCL Container (15 MT)",
+      "loadingCapacity": "15 MT in 20ft FCL Dry Container",
+      "shelfLife": "36 Months in cool dry storage",
+      "exportMarkets": "USA, Germany, France, Italy, Japan, Australia, UAE, Canada",
+      "qualityAssurance": "ASTA Cleanliness Certified, Piperine Tested (5.5%+), ISO 22000",
+      "benefits": [
+        "Heavy Liter Weight (550 g/l to 630 g/l TGSEB)",
+        "High Piperine Content (5.5% to 7.0%) providing sharp bite",
+        "Spiral Machine Cleaned for zero dust and stones"
+      ],
+      "varieties": [
+        { "name": "Tellicherry Garbled Extra Bold (TGSEB)", "desc": "Berry size > 4.75mm, dark brown-black, rich aromatic complexity." },
+        { "name": "Tellicherry Special Garbled (TSG)", "desc": "Berry size > 4.25mm, premium culinary pepper." },
+        { "name": "Malabar Garbled 1 (MG1)", "desc": "Standard export grade black pepper, bulk industry workhorse." },
+        { "name": "Crushed & Ground Black Pepper", "desc": "Coarse table cracked and fine 30-60 mesh pepper powder." }
+      ],
+      "specifications": [
+        { "key": "Density (Liter Weight)", "value": "550 g/l, 570 g/l, 600 g/l, 630 g/l (TGSEB)" },
+        { "key": "Piperine Content", "value": "5.5% Minimum" },
+        { "key": "Moisture", "value": "11% Max" },
+        { "key": "Light Berries", "value": "1% Max (Garbled)" }
+      ],
+      "packagingOptions": [
+        "25 kg / 50 kg PP Bags with PE Inner Liner",
+        "25 kg Kraft Paper Multi-Wall Bags"
+      ],
+      "grades": ["TGSEB Premium Select", "MG1 Export Standard"],
+      "applications": ["Gourmet Pepper Grinders", "Meat Curing & Charcuterie", "Essential Oil Extraction"],
+      "faqs": [
+        { "q": "What does TGSEB stand for?", "a": "TGSEB stands for Tellicherry Garbled Special Extra Bold, representing the largest and most aromatic 4.75mm+ peppercorns." }
+      ],
+      "relatedProductIds": ["turmeric", "cardamom", "cloves"]
+    },
+    {
+      "id": "cardamom",
+      "slug": "cardamom",
+      "categoryId": "indian-spices",
+      "categoryName": "Indian Spices",
+      "name": "Green Cardamom (Queen of Spices)",
+      "tagline": "Aromatic 8mm+ Extra Bold Green Cardamom Pods from Idukki",
+      "heroImage": "https://images.unsplash.com/photo-1599940824399-b87987ceb72a?auto=format&fit=crop&w=1200&q=80",
+      "description": "Sun-cured, vibrant green 7mm, 8mm, and 8.5mm+ Alleppey Green Cardamom pods bursting with essential oils.",
+      "overview": "India's Western Ghats produce the world's most fragrant Green Cardamom. Sharp Global Exim delivers color-sorted, plump pods packed in light-proof vacuum foil bags to preserve volatile aroma for international luxury markets.",
+      "origin": "Idukki Hills, Kerala, India",
+      "harvestSeason": "August to February",
+      "moq": "100 KG (Air Cargo) / 1 MT (Sea Cargo)",
+      "loadingCapacity": "8 MT in 20ft FCL Container",
+      "shelfLife": "24 Months in sealed light-barrier packaging",
+      "exportMarkets": "Saudi Arabia, UAE, Kuwait, Qatar, Jordan, Sweden, Finland, UK, USA",
+      "qualityAssurance": "Spices Board India Grading, Volatile Oil Content (> 7%), ETO Free",
+      "benefits": [
+        "Intense green color preserved without artificial dyes",
+        "High Volatile Essential Oil (7.0% to 9.5%)",
+        "Hand-sorted size grading (6mm to 8.5mm+)"
+      ],
+      "varieties": [
+        { "name": "8mm+ Extra Bold Green Cardamom (AGEB)", "desc": "Jumbo green pods, rich oil content, top choice in Gulf markets." },
+        { "name": "7.5mm Bold Green Cardamom (AGB)", "desc": "Plump green pods for premium tea blends and culinary use." },
+        { "name": "7mm Superior Green Cardamom (AGS)", "desc": "Standard commercial high-aroma green pods." },
+        { "name": "Cardamom Seeds & Powder", "desc": "Decorticated dark seeds and freshly milled powder." }
+      ],
+      "specifications": [
+        { "key": "Pod Size Range", "value": "6.0mm, 7.0mm, 7.5mm, 8.0mm, 8.5mm+" },
+        { "key": "Volatile Oil", "value": "7.0% to 9.5% v/w" },
+        { "key": "Liter Weight", "value": "380 g/l to 430 g/l" },
+        { "key": "Color Grade", "value": "Deep Natural Emerald Green" }
+      ],
+      "packagingOptions": [
+        "5 kg / 10 kg Light-Proof Aluminum Foil Vacuum Bags in Master Cartons",
+        "Custom Retail Glass Jars & Tins"
+      ],
+      "grades": ["AGEB 8mm Jumbo Green", "AGB 7.5mm Premium"],
+      "applications": ["Arabic Gahwa Coffee & Chai Blends", "Nordic Bakery & Confectionery", "Perfumery & Flavors"],
+      "faqs": [
+        { "q": "Why is vacuum foil packaging critical for cardamom?", "a": "Cardamom essential oils degrade rapidly when exposed to light and oxygen. Vacuum foil bags maintain farm-fresh aroma." }
+      ],
+      "relatedProductIds": ["black-pepper", "cloves", "cinnamon"]
+    },
+    {
+      "id": "cumin-seeds",
+      "slug": "cumin-seeds",
+      "categoryId": "indian-spices",
+      "categoryName": "Indian Spices",
+      "name": "Cumin Seeds (Jeera) & Cumin Powder",
+      "tagline": "99.5% Machine Cleaned & Sortexed High-Essential Oil Cumin",
+      "heroImage": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1200&q=80",
+      "description": "Sortex-cleaned Unjha cumin seeds (Jeera) featuring 99.5% to 99.9% purity, rich aroma, and warm earthy flavor.",
+      "overview": "Unjha in Gujarat is the world's epicentre for cumin trading. Sharp Global Exim exports premium Singapore Quality (99% clean) and Europe Quality (99.5%+ Sortex clean) cumin seeds tested for pesticide compliance.",
+      "origin": "Unjha, Gujarat / Rajasthan, India",
+      "harvestSeason": "February to April",
+      "moq": "1 x 20ft FCL Container (13 MT)",
+      "loadingCapacity": "13 MT in 20ft Dry Container",
+      "shelfLife": "24 Months in dry sealed bags",
+      "exportMarkets": "USA, Mexico, Brazil, Spain, UK, UAE, Saudi Arabia, Egypt, Japan",
+      "qualityAssurance": "ISO 22000, HACCP, ASTA Clean, Pesticide MRL Tested",
+      "benefits": [
+        "Sortex Clean 99.5% to 99.9% Purity",
+        "High Volatile Oil (2.5% to 4.0%)",
+        "Low moisture (< 8%) prevents mold in transit"
+      ],
+      "varieties": [
+        { "name": "Cumin Seeds 99.5% Sortex Clean (Europe Quality)", "desc": "Triple cleaned, zero stones or stalks, low pesticide residue." },
+        { "name": "Cumin Seeds 99% Machine Clean (Singapore Quality)", "desc": "Standard commercial grade for bulk grinding." },
+        { "name": "Pure Cumin Powder", "desc": "Cold-ground 60 mesh powder with locked-in essential aroma." }
+      ],
+      "specifications": [
+        { "key": "Purity", "value": "99.0% / 99.5% / 99.9% Sortexed" },
+        { "key": "Volatile Oil", "value": "2.5% Minimum" },
+        { "key": "Foreign Matter", "value": "0.1% Max (Europe Grade)" },
+        { "key": "Moisture", "value": "8% Max" }
+      ],
+      "packagingOptions": [
+        "25 kg / 50 kg PP / Paper Bags with PE Liner",
+        "Big Bags / FIBC (1,000 kg)"
+      ],
+      "grades": ["Europe Quality 99.5% Sortex", "Singapore Quality 99%"],
+      "applications": ["Tex-Mex & Latin American Foods", "Curry Powder Formulations", "Essential Oil Distillation"],
+      "faqs": [
+        { "q": "What is the difference between Singapore Quality and Europe Quality cumin?", "a": "Europe Quality undergoes optical Sortex cleaning achieving 99.5%+ purity and adheres to strict EU MRL pesticide limits." }
+      ],
+      "relatedProductIds": ["coriander-seeds", "turmeric", "fennel-seeds"]
+    },
+    {
+      "id": "coriander-seeds",
+      "slug": "coriander-seeds",
+      "categoryId": "indian-spices",
+      "categoryName": "Indian Spices",
+      "name": "Coriander Seeds (Dhania) & Powder",
+      "tagline": "Fragrant Greenish-Gold Eagle & Badami Coriander Seeds",
+      "heroImage": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1200&q=80",
+      "description": "Aromatic, bold Eagle and Badami coriander seeds sourced from Ramganj, Rajasthan, offered whole, split, or powder.",
+      "overview": "Indian Coriander Seeds are renowned for their citrusy, warm, sweet aroma. Sharp Global Exim supplies double-cleaned Eagle, Badami, and Scooter quality coriander seeds to global spice repackers.",
+      "origin": "Ramganj Mandi, Rajasthan / Madhya Pradesh, India",
+      "harvestSeason": "February to April",
+      "moq": "1 x 20ft FCL Container (10 MT)",
+      "loadingCapacity": "10 MT in 20ft Container / 22 MT in 40ft HC Container",
+      "shelfLife": "24 Months in cool dry storage",
+      "exportMarkets": "USA, UK, Malaysia, South Africa, UAE, Saudi Arabia, Germany, Canada",
+      "qualityAssurance": "ASTA Standard, Machine Cleaned, Free from Weevils & Mold",
+      "benefits": [
+        "High Essential Oil Content (0.6% to 1.2%)",
+        "Clean, uniform size seeds with citrus aroma notes",
+        "Splits rate under 2% in whole seed grades"
+      ],
+      "varieties": [
+        { "name": "Eagle Quality Coriander Seeds", "desc": "Light green-brown color, bold seed size, high aroma." },
+        { "name": "Badami Quality Coriander Seeds", "desc": "Golden brown color, crisp texture, economical workhorse grade." },
+        { "name": "Scooter Green Coriander Seeds", "desc": "Vibrant parrot green seeds reserved for gourmet retail." },
+        { "name": "Split Coriander (Dhana Dal)", "desc": "Roasted salted split seeds popular as digestives." }
+      ],
+      "specifications": [
+        { "key": "Purity", "value": "98% / 99% / 99.5% Machine Cleaned" },
+        { "key": "Splits", "value": "5% Max (Whole Grade)" },
+        { "key": "Moisture", "value": "9% Max" }
+      ],
+      "packagingOptions": [
+        "25 kg / 40 kg PP Bags with Inner Poly Bags",
+        "Jute Bags upon buyer specification"
+      ],
+      "grades": ["Scooter Extra Green", "Eagle Grade A", "Badami Standard"],
+      "applications": ["Spice Grinding & Blending", "Pickling & Sausage Manufacture", "Craft Beer Brewing"],
+      "faqs": [
+        { "q": "What container load can coriander seeds achieve?", "a": "Coriander is light in weight; a 20ft container holds approximately 10 MT, while a 40ft High Cube holds 22 MT." }
+      ],
+      "relatedProductIds": ["cumin-seeds", "fennel-seeds", "fenugreek-seeds"]
+    },
+    {
+      "id": "fennel-seeds",
+      "slug": "fennel-seeds",
+      "categoryId": "indian-spices",
+      "categoryName": "Indian Spices",
+      "name": "Fennel Seeds (Saunf)",
+      "tagline": "Sweet, Aromatic Green Lucknow & Medium Fennel Seeds",
+      "heroImage": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1200&q=80",
+      "description": "Sun-cured sweet green Lucknow & Gujarat fennel seeds (Saunf) cleaned via multi-deck seed sorters.",
+      "overview": "Fennel seeds from Gujarat and Rajasthan are famous for their high anethole oil content giving a sweet anise-like flavor. Sharp Global Exim exports machine-cleaned and Sortex-cleaned fennel seeds worldwide.",
+      "origin": "Unjha, Gujarat / Rajasthan, India",
+      "harvestSeason": "March to May",
+      "moq": "1 x 20ft FCL Container (13 MT)",
+      "loadingCapacity": "13 MT in 20ft FCL Container",
+      "shelfLife": "24 Months in dry storage",
+      "exportMarkets": "USA, UK, UAE, Saudi Arabia, Malaysia, Singapore, Germany, Italy",
+      "qualityAssurance": "ISO 22000, ASTA Standard, Low Anethole Volatile Loss Guaranteed",
+      "benefits": [
+        "Naturally sweet licorice flavor Profile",
+        "Sortex cleaned for 99.5% purity",
+        "Vibrant light green to jade green color options"
+      ],
+      "varieties": [
+        { "name": "Lucknow Special Green Fennel", "desc": "Small slender jade green seeds, intense natural sweetness." },
+        { "name": "Gujarat Medium Fennel Seeds", "desc": "Bold seeds, golden-green hue, widely used in food processing." },
+        { "name": "Fennel Seed Powder", "desc": "Aromatic fine powder for bakery and spice mixes." }
+      ],
+      "specifications": [
+        { "key": "Purity", "value": "98% / 99% / 99.5% Sortex Clean" },
+        { "key": "Volatile Oil", "value": "1.5% Minimum" },
+        { "key": "Moisture", "value": "9% Max" }
+      ],
+      "packagingOptions": ["25 kg PP Bags with PE Liners", "Paper Bags"],
+      "grades": ["Lucknow Super Green", "Export Standard 99%"],
+      "applications": ["Confectionery & Mouth Fresheners", "Herbal Teas & Digestives", "Italian Sausage Seasonings"],
+      "faqs": [
+        { "q": "What makes Lucknow fennel seeds unique?", "a": "Lucknow fennel seeds are smaller, bright jade green, and possess an extraordinarily sweet anise flavor profile." }
+      ],
+      "relatedProductIds": ["cumin-seeds", "coriander-seeds", "ajwain"]
+    },
+    {
+      "id": "fenugreek-seeds",
+      "slug": "fenugreek-seeds",
+      "categoryId": "indian-spices",
+      "categoryName": "Indian Spices",
+      "name": "Fenugreek Seeds (Methi)",
+      "tagline": "Bittersweet, Golden-Yellow Fenugreek Rich in Trigonelline",
+      "heroImage": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1200&q=80",
+      "description": "Cleaned golden yellow fenugreek seeds (Methi) prized for maple-like aroma and medicinal galactagogue properties.",
+      "overview": "Sharp Global Exim exports high-purity Indian fenugreek seeds used in curry powders, maple syrup flavoring extracts, nutraceuticals, and animal feed industries across Europe and America.",
+      "origin": "Rajasthan / Madhya Pradesh, India",
+      "harvestSeason": "March to May",
+      "moq": "1 x 20ft FCL Container (20 MT)",
+      "loadingCapacity": "20 MT in 20ft FCL Container",
+      "shelfLife": "24 Months in cool dry warehouse",
+      "exportMarkets": "USA, Germany, UK, Japan, South Africa, UAE, Netherlands",
+      "qualityAssurance": "Non-GMO, Free from Pesticide Residues, ASTA Clean",
+      "benefits": [
+        "High protein & fiber content",
+        "Rich in Saponins & Trigonelline alkaloid",
+        "Clean, uniform golden yellow seeds"
+      ],
+      "varieties": [
+        { "name": "Machine Clean Fenugreek Seeds (99% Clean)", "desc": "Standard commercial grade." },
+        { "name": "Sortex Clean Fenugreek Seeds (99.5% Clean)", "desc": "Premium purity for nutraceutical encapsulation." }
+      ],
+      "specifications": [
+        { "key": "Purity", "value": "99.0% / 99.5% Sortex Clean" },
+        { "key": "Moisture", "value": "8.5% Max" },
+        { "key": "Protein Content", "value": "26% Minimum" }
+      ],
+      "packagingOptions": ["25 kg / 50 kg PP Bags with Inner Poly Bags"],
+      "grades": ["Grade A Sortex", "Grade B Commercial"],
+      "applications": ["Curry Powder Blends", "Nutraceutical Capsules & Supplements", "Artificial Maple Flavoring"],
+      "faqs": [
+        { "q": "What is the container loading capacity for Fenugreek?", "a": "Fenugreek is a dense seed; a 20ft container easily accommodates 20 MT." }
+      ],
+      "relatedProductIds": ["mustard-seeds", "cumin-seeds", "coriander-seeds"]
+    },
+    {
+      "id": "mustard-seeds",
+      "slug": "mustard-seeds",
+      "categoryId": "indian-spices",
+      "categoryName": "Indian Spices",
+      "name": "Mustard Seeds (Yellow, Black & Brown)",
+      "tagline": "Pungent, Oil-Rich Bold Yellow & Black Mustard Seeds",
+      "heroImage": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1200&q=80",
+      "description": "High-oil bold yellow, brown, and black mustard seeds cleaned via gravity separators for condiment and oil manufacturing.",
+      "overview": "Indian mustard seeds are prized for their sharp allyl isothiocyanate pungency. Sharp Global Exim supplies cleaned yellow and black mustard seeds to Dijon mustard makers, pickle processors, and oil pressers worldwide.",
+      "origin": "Rajasthan / Haryana / West Bengal, India",
+      "harvestSeason": "February to April",
+      "moq": "1 x 20ft FCL Container (18 MT)",
+      "loadingCapacity": "18 MT in 20ft Container",
+      "shelfLife": "24 Months in dry warehouse",
+      "exportMarkets": "USA, France, Germany, Poland, Canada, UAE, Bangladesh",
+      "qualityAssurance": "ISO 22000, Non-GMO Certified, Low Moisture Standard",
+      "benefits": [
+        "High Oil Content (38% to 42%)",
+        "Strong Pungency & Sharp Aroma",
+        "Double Machine Cleaned 99.5% Purity"
+      ],
+      "varieties": [
+        { "name": "Bold Yellow Mustard Seeds", "desc": "Large round yellow seeds, preferred for prepared table mustard." },
+        { "name": "Small Black / Brown Mustard Seeds (Rai)", "desc": "Pungent tiny seeds used in Indian tempering and oil pressing." }
+      ],
+      "specifications": [
+        { "key": "Purity", "value": "99.0% / 99.5% Sortex Clean" },
+        { "key": "Oil Content", "value": "38% to 42%" },
+        { "key": "Moisture", "value": "8% Max" }
+      ],
+      "packagingOptions": ["25 kg / 50 kg PP Bags with PE Inner Bags"],
+      "grades": ["Grade A Yellow Select", "Grade A Black Rai"],
+      "applications": ["Prepared Mustard Paste Industry", "Pickle & Sauce Manufacturing", "Edible Mustard Oil Extraction"],
+      "faqs": [
+        { "q": "Do you export yellow mustard suitable for Dijon mustard manufacturing?", "a": "Yes, our bold yellow mustard seeds meet European specifications for oil and mucilage content." }
+      ],
+      "relatedProductIds": ["fenugreek-seeds", "ajwain", "cumin-seeds"]
+    },
+    {
+      "id": "ajwain",
+      "slug": "ajwain",
+      "categoryId": "indian-spices",
+      "categoryName": "Indian Spices",
+      "name": "Ajwain Seeds (Carom Seeds)",
+      "tagline": "Thymol-Rich Carom Seeds with Intense Aromatic Heat",
+      "heroImage": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1200&q=80",
+      "description": "Cleaned, grayish-green carom seeds (Ajwain) boasting high thymol essential oil content for digestive and culinary applications.",
+      "overview": "Ajwain (Carom) seeds cultivated in Rajasthan and Gujarat contain up to 5% essential oil rich in natural thymol. Sharp Global Exim supplies machine-cleaned Ajwain to spice houses and digestive tonic manufacturers globally.",
+      "origin": "Rajasthan / Gujarat, India",
+      "harvestSeason": "January to March",
+      "moq": "500 KG (Air Cargo) / 1 x 20ft FCL Container (11 MT)",
+      "loadingCapacity": "11 MT in 20ft Container",
+      "shelfLife": "24 Months in cool dry storage",
+      "exportMarkets": "USA, UK, UAE, Saudi Arabia, Malaysia, Canada, Kenya",
+      "qualityAssurance": "ASTA Clean, Free from Dust, High Thymol Standardized",
+      "benefits": [
+        "High Essential Oil (2.5% to 5.0% Thymol-rich)",
+        "Potent digestive & carminative properties",
+        "Machine cleaned to eliminate fine grit"
+      ],
+      "varieties": [
+        { "name": "Super Fine Green Ajwain", "desc": "Small green-gray seeds with intense fragrance." },
+        { "name": "Machine Clean Ajwain 99%", "desc": "Commercial grade for spice grinding." }
+      ],
+      "specifications": [
+        { "key": "Purity", "value": "98% / 99% Machine Cleaned" },
+        { "key": "Volatile Oil (Thymol)", "value": "3.0% Minimum" },
+        { "key": "Moisture", "value": "9% Max" }
+      ],
+      "packagingOptions": ["25 kg PP Bags with PE Liners"],
+      "grades": ["Grade A Super Clean"],
+      "applications": ["Bakery & Savory Snacks", "Pharma & Herbal Tonics", "Digestive Formulations"],
+      "faqs": [
+        { "q": "What essential oil component gives Ajwain its medicinal value?", "a": "Ajwain essential oil contains up to 50% Thymol, a natural antiseptic and digestive compound." }
+      ],
+      "relatedProductIds": ["fennel-seeds", "mustard-seeds", "cumin-seeds"]
+    },
+    {
+      "id": "cloves",
+      "slug": "cloves",
+      "categoryId": "indian-spices",
+      "categoryName": "Indian Spices",
+      "name": "Premium Whole Cloves (Laung)",
+      "tagline": "Aromatic Reddish-Brown Cloves Rich in Eugenol Essential Oil",
+      "heroImage": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1200&q=80",
+      "description": "Hand-picked reddish-brown whole cloves with fully formed heads, packed with eugenol aroma.",
+      "overview": "Sourced from the lush Western Ghats plantations of Tamil Nadu and Kerala, Indian Cloves are renowned for their high essential oil content (16% to 19%). Sharp Global Exim delivers hand-picked Lal Pari grade cloves worldwide.",
+      "origin": "Kanyakumari, Tamil Nadu / Kerala, India",
+      "harvestSeason": "December to March",
+      "moq": "500 KG (Air Freight) / 1 x 20ft FCL Container (11 MT)",
+      "loadingCapacity": "11 MT in 20ft Container",
+      "shelfLife": "36 Months in cool sealed containers",
+      "exportMarkets": "USA, Germany, UAE, Saudi Arabia, UK, France, Indonesia",
+      "qualityAssurance": "ASTA Standard, High Eugenol Tested (> 80% in oil), Zero Headless Cloves",
+      "benefits": [
+        "High Volatile Oil (16% to 19% v/w)",
+        "Hand-picked for intact flower heads",
+        "Natural dental antiseptic & aromatic spice"
+      ],
+      "varieties": [
+        { "name": "Lal Pari Whole Cloves (Grade A)", "desc": "Bright reddish-brown, plump head, zero stems or headless cloves." },
+        { "name": "FAQ Commercial Cloves", "desc": "Standard grade with minimal stems for oil distillation." }
+      ],
+      "specifications": [
+        { "key": "Volatile Oil", "value": "16.0% to 19.0% Minimum" },
+        { "key": "Headless Cloves", "value": "< 2% Max (Handpicked)" },
+        { "key": "Moisture", "value": "11% Max" }
+      ],
+      "packagingOptions": ["25 kg PP Bags / Cartons with Inner Foil Liners"],
+      "grades": ["Lal Pari Super Handpicked", "FAQ Grade"],
+      "applications": ["Dental & Pharma Eugenol", "Gourmet Baking & Stews", "Cigarette & Fragrance Industry"],
+      "faqs": [
+        { "q": "What is the volatile oil percentage in your cloves?", "a": "Our handpicked Lal Pari cloves test between 16% to 19% essential oil containing over 80% pure eugenol." }
+      ],
+      "relatedProductIds": ["cardamom", "cinnamon", "star-anise"]
+    },
+    {
+      "id": "cinnamon",
+      "slug": "cinnamon",
+      "categoryId": "indian-spices",
+      "categoryName": "Indian Spices",
+      "name": "Cinnamon Quills & Cassia Bark",
+      "tagline": "Sweet Fragrant Ceylon-Style Cinnamon & Bold Cassia Rolls",
+      "heroImage": "https://images.unsplash.com/photo-1509358271058-acd05cc93898?auto=format&fit=crop&w=1200&q=80",
+      "description": "Sweet, fragile multi-layered cinnamon quills and thick aromatic cassia bark sourced from Southern Indian plantations.",
+      "overview": "Sharp Global Exim exports pure Ceylon-style true cinnamon quills and high-cinnamaldehyde cassia bark rolls carefully peeled and sun-dried for global bakeries, flavorists, and tea blending houses.",
+      "origin": "Kerala / Karnataka, India",
+      "harvestSeason": "May to November",
+      "moq": "500 KG (Air Cargo) / 1 x 20ft Container (9 MT)",
+      "loadingCapacity": "9 MT in 20ft Container (Quills) / 14 MT (Cassia Bark)",
+      "shelfLife": "36 Months in cool dry storage",
+      "exportMarkets": "USA, UK, Germany, Spain, UAE, Saudi Arabia, Mexico, Canada",
+      "qualityAssurance": "ISO 22000, Coumarin Tested, ASTA Cleanliness Standard",
+      "benefits": [
+        "Low Coumarin content in true Cinnamon quills",
+        "High Cinnamaldehyde essential oil aroma",
+        "Hand-rolled uniform length sticks"
+      ],
+      "varieties": [
+        { "name": "True Cinnamon Quills (C5 / M4 Grade)", "desc": "Multi-layered delicate quills, sweet delicate fragrance." },
+        { "name": "Cassia Cinnamon Bark Roll (KBBC)", "desc": "Thick single-layer bark, strong spicy aroma, ideal for grinding." },
+        { "name": "Ground Cinnamon Powder", "desc": "Micro-milled fragrant powder for baking and beverages." }
+      ],
+      "specifications": [
+        { "key": "Stick Length", "value": "8 cm, 10 cm, 15 cm or continuous quills" },
+        { "key": "Volatile Oil", "value": "1.5% to 3.0%" },
+        { "key": "Moisture", "value": "12% Max" }
+      ],
+      "packagingOptions": ["10 kg / 25 kg Master Cartons with PE Liners"],
+      "grades": ["C5 Special Cinnamon Quill", "Cassia Split Bark Grade A"],
+      "applications": ["Confectionery & French Pastry", "Mulled Wine & Beverage Infusions", "Herbal Tea Blends"],
+      "faqs": [
+        { "q": "Do you export true Ceylon-type cinnamon?", "a": "Yes, we supply thin multi-layered True Cinnamon quills featuring low coumarin levels under 0.004%." }
+      ],
+      "relatedProductIds": ["cloves", "cardamom", "star-anise"]
+    },
+    {
+      "id": "nutmeg",
+      "slug": "nutmeg",
+      "categoryId": "indian-spices",
+      "categoryName": "Indian Spices",
+      "name": "Whole Nutmeg with Mace (Javitri)",
+      "tagline": "Aromatic Shell-On / Defleshed Nutmeg Nuts & Golden Red Mace Blads",
+      "heroImage": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1200&q=80",
+      "description": "Large ABCD grade whole nutmeg nuts and vibrant golden-red lace Mace (Javitri) from Kerala riverbanks.",
+      "overview": "Cultivated in the fertile tropical soils of Kerala, Indian Nutmeg (Myristica fragrans) produces two distinct luxury spices: the inner nut and the surrounding reticulated aril known as Mace (Javitri). Sharp Global Exim exports premium ABCD grade nutmeg and unbroken Mace.",
+      "origin": "Kerala / Karnataka, India",
+      "harvestSeason": "June to September",
+      "moq": "500 KG (Air Cargo) / 1 x 20ft Container (12 MT)",
+      "loadingCapacity": "12 MT in 20ft FCL Container",
+      "shelfLife": "36 Months in dry dark storage",
+      "exportMarkets": "USA, Germany, Netherlands, UK, UAE, Saudi Arabia, Japan",
+      "qualityAssurance": "Aflatoxin Negative Tested (< 5 ppb), ASTA Clean, ISO 22000",
+      "benefits": [
+        "Aflatoxin-free guaranteed sound kernels",
+        "High Volatile Oil (6.0% to 10.0%)",
+        "Vibrant natural red Mace blades without artificial coloring"
+      ],
+      "varieties": [
+        { "name": "Whole Nutmeg without Shell (ABCD Grade)", "desc": "Large, sound, heavy round nuts without wormholes." },
+        { "name": "Nutmeg with Shell", "desc": "Natural protective outer shell intact for maximum longevity." },
+        { "name": "Whole Red Mace (Javitri)", "desc": "Hand-picked bright red flower aril blades, highly aromatic." }
+      ],
+      "specifications": [
+        { "key": "Nut Size Count", "value": "ABCD (80-90 nuts/lb) | Sound Shrivels" },
+        { "key": "Aflatoxin B1", "value": "< 2 ppb (EU Compliant)" },
+        { "key": "Moisture", "value": "10% Max" }
+      ],
+      "packagingOptions": ["25 kg Jute / PP Bags with Inner Poly Liners", "Cartons for Mace"],
+      "grades": ["ABCD Premium Sound", "Whole Red Mace Class 1"],
+      "applications": ["European Cream Sauces & Bechamel", "Baking & Eggnog Beverages", "Essential Oil Distillation"],
+      "faqs": [
+        { "q": "How do you inspect nutmeg for aflatoxins?", "a": "Every nutmeg lot undergoes UV light sorting and certified LC-MS lab testing to guarantee zero mold toxins." }
+      ],
+      "relatedProductIds": ["star-anise", "cloves", "cinnamon"]
+    },
+    {
+      "id": "star-anise",
+      "slug": "star-anise",
+      "categoryId": "indian-spices",
+      "categoryName": "Indian Spices",
+      "name": "Whole Star Anise (Chakra Phool)",
+      "tagline": "8-Pointed Star Anise Pods Rich in Shikimic Acid",
+      "heroImage": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1200&q=80",
+      "description": "Aromatic, 8-pointed star-shaped anise pods featuring intact seed kernels and high shikimic acid content.",
+      "overview": "Sharp Global Exim exports hand-sorted 8-pointed Star Anise (Chakra Phool) sourced from North-Eastern Indian foothill plantations. Highly prized in Asian 5-spice, biryanis, and pharmaceutical shikimic acid extraction.",
+      "origin": "Arunachal Pradesh / Mizoram, India",
+      "harvestSeason": "September to November",
+      "moq": "500 KG (Air Cargo) / 1 x 20ft Container (7 MT)",
+      "loadingCapacity": "7 MT in 20ft FCL Container (Volume bulk product)",
+      "shelfLife": "36 Months in cool sealed cartons",
+      "exportMarkets": "USA, Germany, UK, UAE, Saudi Arabia, France, Vietnam, Australia",
+      "qualityAssurance": "Hand Sorted (> 85% intact 8-point stars), Shikimic Acid Certified",
+      "benefits": [
+        "High Shikimic Acid content for pharma synthesis",
+        "Intact 8-pointed stars with shiny seed kernels",
+        "Rich Anethole essential oil aroma"
+      ],
+      "varieties": [
+        { "name": "Hand-Sorted Star Anise (80%+ Whole)", "desc": "Perfect star shape for retail and food decoration." },
+        { "name": "Broken Star Anise", "desc": "Economical crushed star pods for extraction and ground spice mixes." }
+      ],
+      "specifications": [
+        { "key": "Star Diameter", "value": "2.5 cm to 3.5 cm" },
+        { "key": "Whole Stars", "value": "80% to 90% Minimum" },
+        { "key": "Moisture", "value": "12% Max" }
+      ],
+      "packagingOptions": ["10 kg / 15 kg Master Cartons with Inner PE Bags"],
+      "grades": ["Grade A Hand Selected Stars"],
+      "applications": ["Chinese Five Spice & Pho Broth", "Pharma Shikimic Acid Extraction", "Liquors & Anisette Drinks"],
+      "faqs": [
+        { "q": "What percentage of stars are unbroken in your shipments?", "a": "Our Grade A Hand-Sorted Star Anise contains a minimum of 85% fully intact 8-point stars." }
+      ],
+      "relatedProductIds": ["bay-leaves", "cloves", "cinnamon"]
+    },
+    {
+      "id": "bay-leaves",
+      "slug": "bay-leaves",
+      "categoryId": "indian-spices",
+      "categoryName": "Indian Spices",
+      "name": "Indian Bay Leaves (Tejpatta / Cassia Bay)",
+      "tagline": "Large Aromatic Cinnamomum Tamala Leaves with Cinnamon Notes",
+      "heroImage": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1200&q=80",
+      "description": "Sun-dried olive green Indian Bay Leaves (Tejpatta) featuring three signature longitudinal veins and clove-cinnamon aroma.",
+      "overview": "Unlike European Laurel bay leaves, Indian Bay Leaves (Tejpatta - Cinnamomum tamala) possess a distinct sweet aroma resembling cinnamon, cloves, and nutmeg. Sharp Global Exim exports hand-cleaned, unbroken leaves.",
+      "origin": "Uttarakhand / Assam / Meghalaya, India",
+      "harvestSeason": "October to March",
+      "moq": "500 KG (Air Cargo) / 1 x 40ft HC Container (6 MT)",
+      "loadingCapacity": "6 MT in 40ft HC Container (High volume product)",
+      "shelfLife": "24 Months in dry warehouse",
+      "exportMarkets": "USA, UK, UAE, Saudi Arabia, Canada, Australia, Malaysia",
+      "qualityAssurance": "Machine Cleaned, Hand Selected, Zero Insects or Mold",
+      "benefits": [
+        "Authentic 3-vein Cinnamomum tamala variety",
+        "Hand-picked for whole leaf integrity and bright olive green color",
+        "Distinct aromatic notes of clove, cinnamon, and eucalyptus"
+      ],
+      "varieties": [
+        { "name": "Hand-Picked Whole Green Tejpatta", "desc": "Large unbroken 10-15cm leaves, vibrant olive green." },
+        { "name": "Standard Commercial Bay Leaves", "desc": "Mixed leaf sizes for commercial spice grinding." }
+      ],
+      "specifications": [
+        { "key": "Leaf Length", "value": "8 cm to 16 cm" },
+        { "key": "Color", "value": "Natural Olive Green" },
+        { "key": "Moisture", "value": "10% Max" }
+      ],
+      "packagingOptions": ["10 kg / 15 kg Compressed Bales or Corrugated Cartons"],
+      "grades": ["Grade A Hand Select Whole Leaf"],
+      "applications": ["Rice Pilafs & Biryani Seasoning", "Soups, Stews & Marinades", "Herbal Infusions"],
+      "faqs": [
+        { "q": "How is Tejpatta different from Mediterranean Bay Leaf?", "a": "Tejpatta comes from Cinnamomum tamala and has a sweet cinnamon-clove aroma with 3 distinct leaf veins." }
+      ],
+      "relatedProductIds": ["star-anise", "cardamom", "cloves"]
+    }
+  ],
+  "imports": [
+    {
+      "id": "aluminium",
+      "slug": "aluminium",
+      "name": "Industrial Aluminium (Ingots, Billets & Wire Rods)",
+      "tagline": "High-Purity 99.7% Primary Aluminium Sourced from Global Smelters",
+      "heroImage": "https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=80",
+      "description": "Primary aluminium ingots (A7/A8), extrusion billets (6063/6061), and EC grade wire rods meeting LME standards.",
+      "overview": "Sharp Global Exim facilitates international import and distribution of high-grade primary aluminium for aerospace, automotive extrusion, construction, and power transmission industries across India and global trade hubs.",
+      "origin": "Middle East / Australia / CIS Region",
+      "moq": "25 Metric Tons (1 x 20ft Container)",
+      "qualityAssurance": "LME Registered Smelter Standards, ISO 9001, Spectro Test Certificates",
+      "grades": [
+        "P1020A / A7 Ingot (99.7% Purity)",
+        "6063 / 6061 Extrusion Billets",
+        "EC Grade Wire Rods (99.5% Conductive)"
+      ],
+      "specifications": [
+        { "key": "Aluminium Purity", "value": "99.70% Minimum (P1020A)" },
+        { "key": "Silicon (Si)", "value": "0.10% Max" },
+        { "key": "Iron (Fe)", "value": "0.20% Max" },
+        { "key": "Ingot Weight", "value": "20 kg - 25 kg per Ingot" }
+      ],
+      "applications": [
+        "Architectural Extrusions & Window Frames",
+        "Automotive Engine Castings & Alloy Wheels",
+        "High-Voltage Electrical Conductor Lines"
+      ],
+      "industries": ["Construction & Infrastructure", "Automotive Manufacturing", "Electrical Power Transmission"]
+    },
+    {
+      "id": "copper",
+      "slug": "copper",
+      "name": "Cathode Copper & Electrolytic Wire Rods",
+      "tagline": "LME Grade A 99.99% Electrolytic Copper Cathodes",
+      "heroImage": "https://images.unsplash.com/photo-1535813547-99c456a41d4a?auto=format&fit=crop&w=1200&q=80",
+      "description": "High-purity LME Grade A Copper Cathodes (99.99%) and continuous cast copper wire rods (8mm).",
+      "overview": "Sharp Global Exim imports prime LME Grade A copper cathodes and wire rods for transformer windings, cable manufacturing, electronic circuit boards, and industrial plumbing applications.",
+      "origin": "Chile / Zambia / DR Congo / Kazakhstan",
+      "moq": "25 Metric Tons (1 x 20ft FCL)",
+      "qualityAssurance": "LME Grade A Registered, SGS / Bureau Veritas Assay Certification",
+      "grades": [
+        "LME Grade A Copper Cathode (99.99% Cu)",
+        "8mm ETP Continuous Cast Copper Wire Rod",
+        "Berry / Birch Copper Scrap (ISR-Compliant)"
+      ],
+      "specifications": [
+        { "key": "Copper Purity", "value": "99.99% Cu (LME Grade A)" },
+        { "key": "Dimensions", "value": "914 mm x 914 mm x 12 mm approx" },
+        { "key": "Weight per Sheet", "value": "125 kg (+/- 1% variance)" },
+        { "key": "Impurities Total", "value": "< 0.0015% (15 ppm max)" }
+      ],
+      "applications": [
+        "Electrical Power Cables & Wiring",
+        "Electric Vehicle (EV) Motors & Batteries",
+        "Transformer Coils & Telecommunication Hardware"
+      ],
+      "industries": ["Electronics & Telecom", "EV Automotive Industry", "Renewable Energy Infrastructure"]
+    }
+  ]
+}
